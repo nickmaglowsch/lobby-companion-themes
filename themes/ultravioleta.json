@@ -1,0 +1,122 @@
+{
+  "format": "lobby-companion-theme/1",
+  "id": "ultravioleta",
+  "name": "Ultravioleta",
+  "author": "Lobby Companion",
+  "description": "Violeta intenso com brilho lilás. Inspirado no tema Ultra Violet do Chrome, sem afiliação.",
+  "colors": {
+    "bg": "#1d1033",
+    "panel": "#28174a",
+    "panel2": "#180c2b",
+    "line": "#432a75",
+    "active": "#3f2770",
+    "text": "#f5efff",
+    "muted": "#bda8e3",
+    "accent": "#b388ff",
+    "accentDim": "#61468f",
+    "onAccent": "#07040d",
+    "good": "#5ce6a8",
+    "bad": "#ff5c8a",
+    "warn": "#ffd166",
+    "physical": "#ff9e6b",
+    "magic": "#7fb2ff",
+    "mixed": "#b388ff",
+    "trueDamage": "#f5efff",
+    "ally": "#6fe3ff",
+    "enemy": "#ff5c8a",
+    "tierS": "#ffd166",
+    "tierA": "#5ce6a8",
+    "tierB": "#7fb2ff",
+    "tierC": "#b388ff",
+    "tierD": "#ff5c8a",
+    "prismatic": "#b388ff",
+    "goldCard": "#ffd166",
+    "silver": "#c0c8d0",
+    "build": "#ff9e6b",
+    "iron": "#a39e98",
+    "bronze": "#c48a5c",
+    "silverRank": "#b8c4cc",
+    "goldRank": "#ffd166",
+    "platinum": "#6fe3ff",
+    "emerald": "#5ce6a8",
+    "diamond": "#7fb2ff",
+    "master": "#b388ff",
+    "grandmaster": "#ff5c8a",
+    "challenger": "#7fd8f5"
+  },
+  "shape": {
+    "radius": 8,
+    "control": 6,
+    "icon": 6,
+    "pill": 8,
+    "gap": 1.1
+  },
+  "type": {
+    "headTransform": "none",
+    "headSpacing": 0,
+    "headScale": 1.1,
+    "headColor": "#e0b3ff"
+  },
+  "app": {
+    "navStyle": "underline",
+    "window": [
+      980,
+      720
+    ]
+  },
+  "home": {
+    "side": "right",
+    "sideWidth": 320,
+    "ranks": "hero",
+    "rows": "tile"
+  },
+  "tiers": {
+    "view": "groups",
+    "grade": "shield",
+    "icon": 36
+  },
+  "match": {
+    "hero": "banner",
+    "tabStyle": "underline",
+    "tips": "card"
+  },
+  "draft": {
+    "steps": "bar"
+  },
+  "assets": {
+    "fundo": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1600\" height=\"1000\" viewBox=\"0 0 1600 1000\"><defs><radialGradient id=\"a\"><stop stop-color=\"#8a4dff\" stop-opacity=\".4\"/><stop offset=\"1\" stop-color=\"#8a4dff\" stop-opacity=\"0\"/></radialGradient><radialGradient id=\"b\"><stop stop-color=\"#e05cff\" stop-opacity=\".22\"/><stop offset=\"1\" stop-color=\"#e05cff\" stop-opacity=\"0\"/></radialGradient></defs><circle cx=\"1380\" cy=\"120\" r=\"620\" fill=\"url(#a)\"/><circle cx=\"160\" cy=\"940\" r=\"560\" fill=\"url(#b)\"/><g fill=\"none\" stroke=\"#b388ff\" opacity=\".12\" stroke-width=\"2\"><circle cx=\"1380\" cy=\"120\" r=\"180\"/><circle cx=\"1380\" cy=\"120\" r=\"280\"/><circle cx=\"1380\" cy=\"120\" r=\"400\"/><circle cx=\"1380\" cy=\"120\" r=\"540\"/></g></svg>"
+  },
+  "effects": {
+    "background": "var(--asset-fundo)",
+    "primaryBg": "#b388ff",
+    "primaryText": "#07040d",
+    "buttonBg": "#341f5d",
+    "buttonBorder": "#5c3f93",
+    "topbarBg": "#180c2b"
+  },
+  "overlay": {
+    "style": {
+      "skin": "glass",
+      "radius": 8,
+      "bg": "#180c2b"
+    },
+    "widgets": {
+      "cs": {
+        "variant": "bar",
+        "versus": "bars"
+      },
+      "scout": {
+        "variant": "cards"
+      },
+      "inhib": {
+        "variant": "ring"
+      },
+      "lane": {
+        "variant": "pill"
+      },
+      "offer": {
+        "variant": "banner"
+      }
+    }
+  }
+}
