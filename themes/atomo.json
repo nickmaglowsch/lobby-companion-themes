@@ -1,0 +1,113 @@
+{
+  "format": "lobby-companion-theme/1",
+  "id": "atomo",
+  "name": "Átomo",
+  "author": "Lobby Companion",
+  "description": "Cinza de editor, equilibrado e discreto. Paleta inspirada no One Dark, sem afiliação.",
+  "colors": {
+    "bg": "#282c34",
+    "panel": "#2f343f",
+    "panel2": "#21252b",
+    "line": "#3e4451",
+    "active": "#3a4150",
+    "text": "#dfe3ea",
+    "muted": "#a3abba",
+    "accent": "#61afef",
+    "accentDim": "#426788",
+    "onAccent": "#0a0b0d",
+    "good": "#98c379",
+    "bad": "#e48188",
+    "warn": "#e5c07b",
+    "physical": "#d19a66",
+    "magic": "#61afef",
+    "mixed": "#cb83e0",
+    "trueDamage": "#dfe3ea",
+    "ally": "#56b6c2",
+    "enemy": "#e48188",
+    "tierS": "#e5c07b",
+    "tierA": "#98c379",
+    "tierB": "#61afef",
+    "tierC": "#cb83e0",
+    "tierD": "#e48188",
+    "prismatic": "#cb83e0",
+    "goldCard": "#e5c07b",
+    "silver": "#c0c8d0",
+    "build": "#d19a66",
+    "iron": "#a39e98",
+    "bronze": "#c48a5c",
+    "silverRank": "#b8c4cc",
+    "goldRank": "#e5c07b",
+    "platinum": "#56b6c2",
+    "emerald": "#98c379",
+    "diamond": "#61afef",
+    "master": "#cb83e0",
+    "grandmaster": "#e48188",
+    "challenger": "#7fd8f5"
+  },
+  "shape": {
+    "radius": 4,
+    "control": 3,
+    "icon": 4,
+    "pill": 4
+  },
+  "type": {
+    "headTransform": "none",
+    "headSpacing": 0,
+    "headWeight": 600,
+    "headColor": "#e5c07b"
+  },
+  "app": {
+    "nav": "side",
+    "navStyle": "block",
+    "navIcons": "both",
+    "railWidth": 152,
+    "window": [
+      980,
+      720
+    ]
+  },
+  "home": {
+    "sideWidth": 300,
+    "ranks": "stack"
+  },
+  "tiers": {
+    "view": "table",
+    "grade": "badge",
+    "icon": 24
+  },
+  "match": {
+    "hero": "bar",
+    "tabStyle": "block",
+    "tips": "edge",
+    "chart": "line"
+  },
+  "draft": {
+    "steps": "bar"
+  },
+  "effects": {
+    "primaryBg": "#61afef",
+    "primaryText": "#0a0b0d",
+    "buttonBg": "#353b48",
+    "buttonBorder": "#465c74",
+    "topbarBg": "#21252b"
+  },
+  "overlay": {
+    "style": {
+      "skin": "edge",
+      "radius": 3,
+      "bg": "#21252b"
+    },
+    "widgets": {
+      "cs": {
+        "variant": "stack",
+        "versus": "bars"
+      },
+      "inhib": {
+        "variant": "box"
+      },
+      "lane": {
+        "variant": "bar"
+      }
+    }
+  }
+}
