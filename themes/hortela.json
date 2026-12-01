@@ -1,0 +1,118 @@
+{
+  "format": "lobby-companion-theme/1",
+  "id": "hortela",
+  "name": "Hortelã",
+  "author": "Lobby Companion",
+  "description": "Azul-marinho fosco com menta e rosa-claro, em letra de código. Paleta inspirada no Poimandres, sem afiliação.",
+  "colors": {
+    "bg": "#1b1e28",
+    "panel": "#222634",
+    "panel2": "#171922",
+    "line": "#303340",
+    "active": "#303852",
+    "text": "#e4f0fb",
+    "muted": "#a6accd",
+    "accent": "#5de4c7",
+    "accentDim": "#397770",
+    "onAccent": "#07080a",
+    "good": "#9be8a0",
+    "bad": "#ff6f8f",
+    "warn": "#fffac2",
+    "physical": "#f5b08a",
+    "magic": "#89ddff",
+    "mixed": "#bfa8f5",
+    "trueDamage": "#e4f0fb",
+    "ally": "#5de4c7",
+    "enemy": "#ff6f8f",
+    "tierS": "#fffac2",
+    "tierA": "#9be8a0",
+    "tierB": "#89ddff",
+    "tierC": "#bfa8f5",
+    "tierD": "#ff6f8f",
+    "prismatic": "#bfa8f5",
+    "goldCard": "#fffac2",
+    "silver": "#c0c8d0",
+    "build": "#f5b08a",
+    "iron": "#a39e98",
+    "bronze": "#c48a5c",
+    "silverRank": "#b8c4cc",
+    "goldRank": "#fffac2",
+    "platinum": "#5de4c7",
+    "emerald": "#9be8a0",
+    "diamond": "#89ddff",
+    "master": "#bfa8f5",
+    "grandmaster": "#ff6f8f",
+    "challenger": "#7fd8f5"
+  },
+  "shape": {
+    "radius": 2,
+    "control": 2,
+    "icon": 2,
+    "pill": 2,
+    "gap": 0.95
+  },
+  "type": {
+    "family": "\"Cascadia Code\", \"Cascadia Mono\", Consolas, monospace",
+    "headTransform": "lowercase",
+    "headSpacing": 0,
+    "headWeight": 600,
+    "scale": 0.95,
+    "headColor": "#add7ff"
+  },
+  "app": {
+    "navStyle": "text",
+    "window": [
+      980,
+      720
+    ]
+  },
+  "home": {
+    "sideWidth": 300,
+    "rows": "compact",
+    "chart": "line"
+  },
+  "tiers": {
+    "view": "table",
+    "grade": "text",
+    "icon": 22
+  },
+  "match": {
+    "hero": "bar",
+    "tabStyle": "block",
+    "tips": "plain",
+    "chart": "line"
+  },
+  "draft": {
+    "steps": "bar"
+  },
+  "effects": {
+    "primaryBg": "#5de4c7",
+    "primaryText": "#07080a",
+    "buttonBg": "#292f43",
+    "buttonBorder": "#3a5a5e",
+    "topbarBg": "#171922"
+  },
+  "overlay": {
+    "style": {
+      "skin": "panel",
+      "radius": 2,
+      "family": "\"Cascadia Code\", \"Cascadia Mono\", Consolas, monospace",
+      "bg": "#171922"
+    },
+    "widgets": {
+      "cs": {
+        "variant": "line",
+        "versus": "table"
+      },
+      "item": {
+        "variant": "text"
+      },
+      "scout": {
+        "variant": "compact"
+      },
+      "graph": {
+        "variant": "line"
+      }
+    }
+  }
+}
