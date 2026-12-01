@@ -1,0 +1,113 @@
+{
+  "format": "lobby-companion-theme/1",
+  "id": "cobalto",
+  "name": "Cobalto",
+  "author": "Lobby Companion",
+  "description": "Azul forte com amarelo vivo, alto contraste. Paleta inspirada no Cobalt2, sem afiliação.",
+  "colors": {
+    "bg": "#193549",
+    "panel": "#1f4662",
+    "panel2": "#15232d",
+    "line": "#2f5f80",
+    "active": "#28557a",
+    "text": "#ffffff",
+    "muted": "#a9c3d6",
+    "accent": "#ffc600",
+    "accentDim": "#817628",
+    "onAccent": "#060d12",
+    "good": "#5ff02e",
+    "bad": "#ff8f99",
+    "warn": "#ffc600",
+    "physical": "#ff9d00",
+    "magic": "#54b8ff",
+    "mixed": "#c9a0ff",
+    "trueDamage": "#ffffff",
+    "ally": "#80fcff",
+    "enemy": "#ff8f99",
+    "tierS": "#ffc600",
+    "tierA": "#5ff02e",
+    "tierB": "#54b8ff",
+    "tierC": "#c9a0ff",
+    "tierD": "#ff8f99",
+    "prismatic": "#c9a0ff",
+    "goldCard": "#ffc600",
+    "silver": "#c0c8d0",
+    "build": "#ff9d00",
+    "iron": "#aaa6a0",
+    "bronze": "#cd9d76",
+    "silverRank": "#b8c4cc",
+    "goldRank": "#ffc600",
+    "platinum": "#80fcff",
+    "emerald": "#5ff02e",
+    "diamond": "#54b8ff",
+    "master": "#c9a0ff",
+    "grandmaster": "#ff8f99",
+    "challenger": "#7fd8f5"
+  },
+  "shape": {
+    "radius": 4,
+    "control": 3,
+    "icon": 4,
+    "pill": 4
+  },
+  "type": {
+    "headTransform": "none",
+    "headSpacing": 0,
+    "headWeight": 600,
+    "headColor": "#ff9d00"
+  },
+  "app": {
+    "nav": "side",
+    "navStyle": "block",
+    "navIcons": "both",
+    "railWidth": 152,
+    "window": [
+      980,
+      720
+    ]
+  },
+  "home": {
+    "sideWidth": 300,
+    "ranks": "stack"
+  },
+  "tiers": {
+    "view": "table",
+    "grade": "badge",
+    "icon": 24
+  },
+  "match": {
+    "hero": "bar",
+    "tabStyle": "block",
+    "tips": "edge",
+    "chart": "line"
+  },
+  "draft": {
+    "steps": "bar"
+  },
+  "effects": {
+    "primaryBg": "#ffc600",
+    "primaryText": "#060d12",
+    "buttonBg": "#244e6e",
+    "buttonBorder": "#5d7664",
+    "topbarBg": "#15232d"
+  },
+  "overlay": {
+    "style": {
+      "skin": "edge",
+      "radius": 3,
+      "bg": "#15232d"
+    },
+    "widgets": {
+      "cs": {
+        "variant": "stack",
+        "versus": "bars"
+      },
+      "inhib": {
+        "variant": "box"
+      },
+      "lane": {
+        "variant": "bar"
+      }
+    }
+  }
+}
