@@ -56,9 +56,11 @@ jobs:
           APP: app
           IDS: ${{ steps.ids.outputs.ids }}
         run: |
-          set -o pipefail
-          node base/scripts/store.mjs check --dir pr/themes $IDS | tee report.txt
+          code=0
+          node base/scripts/store.mjs check --dir pr/themes $IDS > report.txt || code=$?
+          cat report.txt
           { echo '```'; cat report.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          exit $code
 
   pictures:
     needs: check
