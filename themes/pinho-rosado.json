@@ -1,0 +1,121 @@
+{
+  "format": "lobby-companion-theme/1",
+  "id": "pinho-rosado",
+  "name": "Pinho Rosado",
+  "author": "Lobby Companion",
+  "description": "Rosa antigo, dourado e pinheiros ao anoitecer. Paleta inspirada no Rosé Pine, sem afiliação.",
+  "colors": {
+    "bg": "#191724",
+    "panel": "#221f32",
+    "panel2": "#1f1d2e",
+    "line": "#393552",
+    "active": "#332f4a",
+    "text": "#e0def4",
+    "muted": "#a5a0be",
+    "accent": "#ebbcba",
+    "accentDim": "#776168",
+    "onAccent": "#060609",
+    "good": "#8fd0a5",
+    "bad": "#eb6f92",
+    "warn": "#f6c177",
+    "physical": "#f0a080",
+    "magic": "#7fb4d0",
+    "mixed": "#c4a7e7",
+    "trueDamage": "#e0def4",
+    "ally": "#9ccfd8",
+    "enemy": "#eb6f92",
+    "tierS": "#f6c177",
+    "tierA": "#8fd0a5",
+    "tierB": "#7fb4d0",
+    "tierC": "#c4a7e7",
+    "tierD": "#eb6f92",
+    "prismatic": "#c4a7e7",
+    "goldCard": "#f6c177",
+    "silver": "#c0c8d0",
+    "build": "#f0a080",
+    "iron": "#a39e98",
+    "bronze": "#c48a5c",
+    "silverRank": "#b8c4cc",
+    "goldRank": "#f6c177",
+    "platinum": "#9ccfd8",
+    "emerald": "#8fd0a5",
+    "diamond": "#7fb4d0",
+    "master": "#c4a7e7",
+    "grandmaster": "#eb6f92",
+    "challenger": "#7fd8f5"
+  },
+  "shape": {
+    "radius": 10,
+    "control": 8,
+    "icon": 8,
+    "pill": 10,
+    "gap": 1.1
+  },
+  "type": {
+    "headTransform": "none",
+    "headSpacing": 0,
+    "headScale": 1.08,
+    "headColor": "#f6c177"
+  },
+  "app": {
+    "navStyle": "pill",
+    "navIcons": "both",
+    "window": [
+      980,
+      720
+    ]
+  },
+  "home": {
+    "sideWidth": 310,
+    "ranks": "hero"
+  },
+  "tiers": {
+    "view": "cards",
+    "grade": "hex",
+    "icon": 36
+  },
+  "match": {
+    "hero": "card",
+    "tabStyle": "pill",
+    "tips": "edge"
+  },
+  "draft": {
+    "steps": "pill"
+  },
+  "assets": {
+    "fundo": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1600\" height=\"1000\" viewBox=\"0 0 1600 1000\"><defs><radialGradient id=\"g\"><stop stop-color=\"#ebbcba\" stop-opacity=\".16\"/><stop offset=\"1\" stop-color=\"#ebbcba\" stop-opacity=\"0\"/></radialGradient></defs><circle cx=\"1100\" cy=\"760\" r=\"620\" fill=\"url(#g)\"/><path d=\"M0 1000V880l60-110 50 90 70-150 70 150 50-90 60 110 70-140 70 150 60-100 70 120 80-170 70 160 60-90 60 100 70-130 70 140 70-160 80 160 60-110 60 110 70-140 60 130 70-110 50 90V1000z\" fill=\"#221f32\" opacity=\".9\"/></svg>"
+  },
+  "effects": {
+    "background": "var(--asset-fundo)",
+    "primaryBg": "#ebbcba",
+    "primaryText": "#060609",
+    "buttonBg": "#2b273e",
+    "buttonBorder": "#605369",
+    "topbarBg": "#1f1d2e"
+  },
+  "overlay": {
+    "style": {
+      "skin": "flat",
+      "radius": 10,
+      "bg": "#1f1d2e"
+    },
+    "widgets": {
+      "cs": {
+        "variant": "stack",
+        "versus": "chips"
+      },
+      "item": {
+        "variant": "row"
+      },
+      "scout": {
+        "variant": "compact"
+      },
+      "inhib": {
+        "variant": "pill"
+      },
+      "lane": {
+        "variant": "pill"
+      }
+    }
+  }
+}
