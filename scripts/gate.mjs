@@ -29,15 +29,15 @@ async function api(path, { method = "GET", body, ok = [200, 201, 204] } = {}) {
 }
 
 /** Who may do what. `owners`: { id: { user, login, at, author } }; a removed theme keeps its owner. */
-export function ownerErrors({ id, status, user, author, owners, blocked, now }) {
+export function ownerErrors({ id, status, user, author, owners, blocked, now, limits = true }) {
   const errors = [];
   const mine = owners[id];
   if (blocked.includes(user)) errors.push("this account cannot publish themes here");
   if (status === "added") {
     if (mine && mine.user !== user) errors.push(`the id "${id}" belongs to another person: use another one`);
     const others = Object.values(owners).filter((o) => o.user === user);
-    if (!mine && others.filter((o) => now - Date.parse(o.at) < DAY).length >= MAX_DAY) errors.push(`at most ${MAX_DAY} new themes per day: try again tomorrow`);
-    if (!mine && others.length >= MAX_TOTAL) errors.push(`at most ${MAX_TOTAL} themes per person`);
+    if (!mine && limits && others.filter((o) => now - Date.parse(o.at) < DAY).length >= MAX_DAY) errors.push(`at most ${MAX_DAY} new themes per day: try again tomorrow`);
+    if (!mine && limits && others.length >= MAX_TOTAL) errors.push(`at most ${MAX_TOTAL} themes per person`);
   } else if (!mine || mine.user !== user) errors.push(`only the person who published "${id}" can change or remove it`);
   if (author) {
     const same = author.trim().toLowerCase();
@@ -70,6 +70,8 @@ async function inspect() {
   const { autoErrors } = await import("./rules.mjs");
   const owners = JSON.parse(readFileSync(join(ROOT, "owners.json"), "utf8"));
   const blocked = JSON.parse(readFileSync(join(ROOT, "blocked.json"), "utf8"));
+  // The limits are against spam: they do not count for the owner of the repository.
+  const limits = pr.author_association !== "OWNER";
   const errors = [];
   let theme = null;
   let raw = null;
@@ -87,8 +89,8 @@ async function inspect() {
     errors.push(...mine.errors, ...(theme ? autoErrors(theme) : []));
     if (theme && !errors.length && Buffer.byteLength(canonical(theme)) > MAX_BLOB) errors.push(`larger than ${MAX_BLOB / 1000} KB`);
   }
-  errors.push(...ownerErrors({ id, status, user, author: theme?.author, owners, blocked, now: Date.now() }));
-  return { verdict: errors.length ? "fail" : "ok", lines: errors, id, status, raw, user, login: pr.user.login, author: theme?.author ?? "" };
+  errors.push(...ownerErrors({ id, status, user, author: theme?.author, owners, blocked, limits, now: Date.now() }));
+  return { limits, verdict: errors.length ? "fail" : "ok", lines: errors, id, status, raw, user, login: pr.user.login, author: theme?.author ?? "" };
 }
 
 const work = join(process.cwd(), "work");

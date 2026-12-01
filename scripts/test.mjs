@@ -55,6 +55,7 @@ for (const bad of [
   { owners: Object.fromEntries(Array.from({ length: MAX_DAY }, (_, i) => [`t${i}`, own(1, { at: "2026-12-09T12:00:00Z" })])) },
   { owners: Object.fromEntries(Array.from({ length: MAX_TOTAL }, (_, i) => [`t${i}`, own(1)])) },
 ]) assert.ok(ownerErrors({ ...base, ...bad }).length, JSON.stringify(bad).slice(0, 120));
+assert.deepEqual(ownerErrors({ ...base, limits: false, owners: Object.fromEntries(Array.from({ length: 60 }, (_, i) => [`t${i}`, own(1, { at: "2026-12-09T12:00:00Z" })])) }), []);
 
 // Every theme has an owner.
 const owners = JSON.parse(readFileSync(join(ROOT, "owners.json"), "utf8"));
