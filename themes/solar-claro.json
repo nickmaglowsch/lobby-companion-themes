@@ -1,0 +1,129 @@
+{
+  "format": "lobby-companion-theme/1",
+  "id": "solar-claro",
+  "name": "Solar Claro",
+  "author": "Lobby Companion",
+  "description": "Papel creme e tons solares, com overlay escuro. Paleta inspirada no Solarized Light, sem afiliação.",
+  "colors": {
+    "bg": "#fdf6e3",
+    "panel": "#fffaf0",
+    "panel2": "#eee8d5",
+    "line": "#ddd6c1",
+    "active": "#e8e0c8",
+    "text": "#073642",
+    "muted": "#586e75",
+    "accent": "#1e6ca4",
+    "accentDim": "#99b8c7",
+    "onAccent": "#ffffff",
+    "good": "#606e00",
+    "bad": "#c22c29",
+    "warn": "#826300",
+    "physical": "#b34213",
+    "magic": "#1e6ca4",
+    "mixed": "#5d61a9",
+    "trueDamage": "#073642",
+    "ally": "#1d716a",
+    "enemy": "#c22c29",
+    "tierS": "#826300",
+    "tierA": "#1d716a",
+    "tierB": "#1e6ca4",
+    "tierC": "#5d61a9",
+    "tierD": "#c22c29",
+    "prismatic": "#5d61a9",
+    "goldCard": "#826300",
+    "silver": "#6c7074",
+    "build": "#b34213",
+    "iron": "#7c7874",
+    "bronze": "#9d6e4a",
+    "silverRank": "#727a7e",
+    "goldRank": "#826300",
+    "platinum": "#1d716a",
+    "emerald": "#606e00",
+    "diamond": "#1e6ca4",
+    "master": "#5d61a9",
+    "grandmaster": "#c22c29",
+    "challenger": "#4a7d8e"
+  },
+  "shape": {
+    "radius": 10,
+    "control": 8,
+    "icon": 8,
+    "pill": 10,
+    "gap": 1.1
+  },
+  "type": {
+    "headTransform": "none",
+    "headSpacing": 0,
+    "headScale": 1.08,
+    "headColor": "#073642"
+  },
+  "app": {
+    "navStyle": "pill",
+    "navIcons": "both",
+    "window": [
+      980,
+      720
+    ],
+    "scheme": "light"
+  },
+  "home": {
+    "sideWidth": 310,
+    "ranks": "hero"
+  },
+  "tiers": {
+    "view": "cards",
+    "grade": "hex",
+    "icon": 36
+  },
+  "match": {
+    "hero": "card",
+    "tabStyle": "pill",
+    "tips": "edge"
+  },
+  "draft": {
+    "steps": "pill"
+  },
+  "effects": {
+    "primaryBg": "#1e6ca4",
+    "primaryText": "#ffffff",
+    "buttonBg": "#fffaf0",
+    "buttonBorder": "#c6c9be",
+    "topbarBg": "#eee8d5",
+    "dialogShadow": "0 18px 50px rgb(20 30 50 / 0.25)"
+  },
+  "overlay": {
+    "style": {
+      "skin": "flat",
+      "radius": 10,
+      "bg": "#073642",
+      "border": "#70b2e1",
+      "text": "#f5f7fa",
+      "muted": "#a4abb7",
+      "accent": "#70b2e1",
+      "good": "#a5b442",
+      "bad": "#ed9493",
+      "ally": "#61b9b3",
+      "enemy": "#ed9493",
+      "gold": "#c8a842"
+    },
+    "widgets": {
+      "cs": {
+        "variant": "stack",
+        "versus": "chips"
+      },
+      "item": {
+        "variant": "row"
+      },
+      "scout": {
+        "variant": "compact"
+      },
+      "inhib": {
+        "variant": "pill"
+      },
+      "lane": {
+        "variant": "pill"
+      }
+    }
+  },
+  "overlayCss": "[data-ui=\"o-scout\"], [data-ui=\"o-cards\"], [data-ui=\"o-offer\"], [data-ui=\"o-cs\"] { --rank-iron: #b2aaa2; --rank-bronze: #d3a079; --rank-silver: #c8d2d8; --rank-gold: #c8a842; --rank-platinum: #61b9b3; --rank-emerald: #a5b442; --rank-diamond: #70b2e1; --rank-master: #a4a7da; --rank-grandmaster: #ed9493; --rank-challenger: #8fe0ff; --prismatic: #a4a7da; --card-gold: #c8a842; --card-silver: #c8d2d8; --build: #e29a7d; --good: #a5b442; --bad: #ed9493; }"
+}
