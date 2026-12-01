@@ -1,0 +1,118 @@
+{
+  "format": "lobby-companion-theme/1",
+  "id": "tons-de-roxo",
+  "name": "Tons de Roxo",
+  "author": "Lobby Companion",
+  "description": "Roxo profundo com amarelo e rosa, para quem gosta de cor. Paleta inspirada no Shades of Purple, sem afiliação.",
+  "colors": {
+    "bg": "#2d2b55",
+    "panel": "#37346b",
+    "panel2": "#24224a",
+    "line": "#4d4a8a",
+    "active": "#494585",
+    "text": "#ffffff",
+    "muted": "#bdb6e8",
+    "accent": "#fad000",
+    "accentDim": "#89752f",
+    "onAccent": "#0b0b15",
+    "good": "#5ff02e",
+    "bad": "#ff8080",
+    "warn": "#fad000",
+    "physical": "#ff9d00",
+    "magic": "#8fbaff",
+    "mixed": "#c9a3ff",
+    "trueDamage": "#ffffff",
+    "ally": "#9effff",
+    "enemy": "#ff8080",
+    "tierS": "#fad000",
+    "tierA": "#5ff02e",
+    "tierB": "#8fbaff",
+    "tierC": "#c9a3ff",
+    "tierD": "#ff8080",
+    "prismatic": "#c9a3ff",
+    "goldCard": "#fad000",
+    "silver": "#c0c8d0",
+    "build": "#ff9d00",
+    "iron": "#a39e98",
+    "bronze": "#c89166",
+    "silverRank": "#b8c4cc",
+    "goldRank": "#fad000",
+    "platinum": "#9effff",
+    "emerald": "#5ff02e",
+    "diamond": "#8fbaff",
+    "master": "#c9a3ff",
+    "grandmaster": "#ff8080",
+    "challenger": "#7fd8f5"
+  },
+  "shape": {
+    "radius": 10,
+    "control": 8,
+    "icon": 8,
+    "pill": 10,
+    "gap": 1.1
+  },
+  "type": {
+    "headTransform": "none",
+    "headSpacing": 0,
+    "headScale": 1.08,
+    "headColor": "#fb94ff"
+  },
+  "app": {
+    "navStyle": "pill",
+    "navIcons": "both",
+    "window": [
+      980,
+      720
+    ]
+  },
+  "home": {
+    "sideWidth": 310,
+    "ranks": "hero"
+  },
+  "tiers": {
+    "view": "cards",
+    "grade": "hex",
+    "icon": 36
+  },
+  "match": {
+    "hero": "card",
+    "tabStyle": "pill",
+    "tips": "edge"
+  },
+  "draft": {
+    "steps": "pill"
+  },
+  "effects": {
+    "background": "radial-gradient(820px 460px at 92% 0%, #b362ff24, transparent 70%)",
+    "primaryBg": "#fad000",
+    "primaryText": "#0b0b15",
+    "buttonBg": "#403d78",
+    "buttonBorder": "#73676c",
+    "topbarBg": "#24224a"
+  },
+  "overlay": {
+    "style": {
+      "skin": "flat",
+      "radius": 10,
+      "bg": "#24224a"
+    },
+    "widgets": {
+      "cs": {
+        "variant": "stack",
+        "versus": "chips"
+      },
+      "item": {
+        "variant": "row"
+      },
+      "scout": {
+        "variant": "compact"
+      },
+      "inhib": {
+        "variant": "pill"
+      },
+      "lane": {
+        "variant": "pill"
+      }
+    }
+  }
+}
