@@ -1,0 +1,11 @@
+{
+  "format": "lobby-companion-theme/1",
+  "id": "teste-ruim",
+  "name": "Teste ruim",
+  "author": "Lobby Companion",
+  "description": "Tema de teste do robô; não é para mesclar.",
+  "colors": {
+    "accent": "#ff9900"
+  },
+  "css": "a{background:url(http://x)}"
+}

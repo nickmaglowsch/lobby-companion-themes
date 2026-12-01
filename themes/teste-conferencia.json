@@ -1,0 +1,10 @@
+{
+  "format": "lobby-companion-theme/1",
+  "id": "teste-conferencia",
+  "name": "Teste da conferência",
+  "author": "Lobby Companion",
+  "description": "Tema de teste do robô; não é para mesclar.",
+  "colors": {
+    "accent": "#ff9900"
+  }
+}
