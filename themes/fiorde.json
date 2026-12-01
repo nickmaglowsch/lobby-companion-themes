@@ -22,7 +22,7 @@
     "magic": "#8fb4e0",
     "mixed": "#c5a0c8",
     "trueDamage": "#eceff4",
-    "ally": "#88c0d0",
+    "ally": "#a9aef5",
     "enemy": "#ee8f98",
     "tierS": "#ebcb8b",
     "tierA": "#a9d18e",
@@ -88,6 +88,7 @@
     "icon": 30
   },
   "match": {
+    "cards": "bar",
     "hero": "card",
     "tabStyle": "pill",
     "tips": "edge"
