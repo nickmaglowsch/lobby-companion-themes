@@ -1,0 +1,118 @@
+{
+  "format": "lobby-companion-theme/1",
+  "id": "carvao-eletrico",
+  "name": "Carvão Elétrico",
+  "author": "Lobby Companion",
+  "description": "Carvão com rosa, limão e azul vibrantes, em letra de código. Paleta inspirada no Monokai, sem afiliação.",
+  "colors": {
+    "bg": "#272822",
+    "panel": "#2f302a",
+    "panel2": "#1f201b",
+    "line": "#49483e",
+    "active": "#49483e",
+    "text": "#f8f8f2",
+    "muted": "#b3ae98",
+    "accent": "#fb6399",
+    "accentDim": "#864358",
+    "onAccent": "#0a0a09",
+    "good": "#a6e22e",
+    "bad": "#ff6b5e",
+    "warn": "#e6db74",
+    "physical": "#fd971f",
+    "magic": "#66d9ef",
+    "mixed": "#ae81ff",
+    "trueDamage": "#f8f8f2",
+    "ally": "#66d9ef",
+    "enemy": "#ff6b5e",
+    "tierS": "#e6db74",
+    "tierA": "#a6e22e",
+    "tierB": "#66d9ef",
+    "tierC": "#ae81ff",
+    "tierD": "#ff6b5e",
+    "prismatic": "#ae81ff",
+    "goldCard": "#e6db74",
+    "silver": "#c0c8d0",
+    "build": "#fd971f",
+    "iron": "#a39e98",
+    "bronze": "#c48a5c",
+    "silverRank": "#b8c4cc",
+    "goldRank": "#e6db74",
+    "platinum": "#66d9ef",
+    "emerald": "#a6e22e",
+    "diamond": "#66d9ef",
+    "master": "#ae81ff",
+    "grandmaster": "#ff6b5e",
+    "challenger": "#7fd8f5"
+  },
+  "shape": {
+    "radius": 2,
+    "control": 2,
+    "icon": 2,
+    "pill": 2,
+    "gap": 0.95
+  },
+  "type": {
+    "family": "\"Cascadia Code\", \"Cascadia Mono\", Consolas, monospace",
+    "headTransform": "lowercase",
+    "headSpacing": 0,
+    "headWeight": 600,
+    "scale": 0.95,
+    "headColor": "#a6e22e"
+  },
+  "app": {
+    "navStyle": "text",
+    "window": [
+      980,
+      720
+    ]
+  },
+  "home": {
+    "sideWidth": 300,
+    "rows": "compact",
+    "chart": "line"
+  },
+  "tiers": {
+    "view": "table",
+    "grade": "text",
+    "icon": 22
+  },
+  "match": {
+    "hero": "bar",
+    "tabStyle": "block",
+    "tips": "plain",
+    "chart": "line"
+  },
+  "draft": {
+    "steps": "bar"
+  },
+  "effects": {
+    "primaryBg": "#fb6399",
+    "primaryText": "#0a0a09",
+    "buttonBg": "#3c3c34",
+    "buttonBorder": "#704e52",
+    "topbarBg": "#1f201b"
+  },
+  "overlay": {
+    "style": {
+      "skin": "panel",
+      "radius": 2,
+      "family": "\"Cascadia Code\", \"Cascadia Mono\", Consolas, monospace",
+      "bg": "#1f201b"
+    },
+    "widgets": {
+      "cs": {
+        "variant": "line",
+        "versus": "table"
+      },
+      "item": {
+        "variant": "text"
+      },
+      "scout": {
+        "variant": "compact"
+      },
+      "graph": {
+        "variant": "line"
+      }
+    }
+  }
+}
