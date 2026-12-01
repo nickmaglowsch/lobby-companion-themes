@@ -23,7 +23,7 @@
     "mixed": "#ae81ff",
     "trueDamage": "#f8f8f2",
     "ally": "#66d9ef",
-    "enemy": "#ff6b5e",
+    "enemy": "#ff9248",
     "tierS": "#e6db74",
     "tierA": "#a6e22e",
     "tierB": "#66d9ef",
@@ -77,6 +77,8 @@
     "icon": 22
   },
   "match": {
+    "splash": false,
+    "cards": "bar",
     "hero": "bar",
     "tabStyle": "block",
     "tips": "plain",
