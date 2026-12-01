@@ -1,0 +1,10 @@
+{
+  "format": "lobby-companion-theme/1",
+  "id": "teste-robo",
+  "name": "Teste do robô",
+  "author": "Lobby Companion",
+  "description": "Tema de teste da publicação automática.",
+  "colors": {
+    "accent": "#ff9900"
+  }
+}
