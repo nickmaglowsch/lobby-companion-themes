@@ -1,0 +1,10 @@
+{
+  "format": "lobby-companion-theme/1",
+  "id": "teste-ruim",
+  "name": "Teste ruim",
+  "author": "Lobby Companion",
+  "description": "visite exemplo.com agora mesmo",
+  "assets": {
+    "a": "data:image/png;base64,iVBORw0KGgo="
+  }
+}
