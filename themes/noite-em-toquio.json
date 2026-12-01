@@ -1,0 +1,122 @@
+{
+  "format": "lobby-companion-theme/1",
+  "id": "noite-em-toquio",
+  "name": "Noite em Tóquio",
+  "author": "Lobby Companion",
+  "description": "Azul-noite com luzes da cidade no horizonte. Paleta inspirada no Tokyo Night, sem afiliação.",
+  "colors": {
+    "bg": "#1a1b26",
+    "panel": "#20222f",
+    "panel2": "#16161e",
+    "line": "#2f334d",
+    "active": "#2c324f",
+    "text": "#c8d3f5",
+    "muted": "#9aa5ce",
+    "accent": "#7aa2f7",
+    "accentDim": "#455884",
+    "onAccent": "#07070a",
+    "good": "#9ece6a",
+    "bad": "#f7768e",
+    "warn": "#e0af68",
+    "physical": "#ff9e64",
+    "magic": "#7aa2f7",
+    "mixed": "#bb9af7",
+    "trueDamage": "#c8d3f5",
+    "ally": "#7dcfff",
+    "enemy": "#f7768e",
+    "tierS": "#e0af68",
+    "tierA": "#9ece6a",
+    "tierB": "#7aa2f7",
+    "tierC": "#bb9af7",
+    "tierD": "#f7768e",
+    "prismatic": "#bb9af7",
+    "goldCard": "#e0af68",
+    "silver": "#c0c8d0",
+    "build": "#ff9e64",
+    "iron": "#a39e98",
+    "bronze": "#c48a5c",
+    "silverRank": "#b8c4cc",
+    "goldRank": "#e0af68",
+    "platinum": "#7dcfff",
+    "emerald": "#9ece6a",
+    "diamond": "#7aa2f7",
+    "master": "#bb9af7",
+    "grandmaster": "#f7768e",
+    "challenger": "#7fd8f5"
+  },
+  "shape": {
+    "radius": 8,
+    "control": 6,
+    "icon": 6,
+    "pill": 8,
+    "gap": 1.1
+  },
+  "type": {
+    "headTransform": "none",
+    "headSpacing": 0,
+    "headScale": 1.1,
+    "headColor": "#bb9af7"
+  },
+  "app": {
+    "navStyle": "underline",
+    "window": [
+      980,
+      720
+    ]
+  },
+  "home": {
+    "side": "right",
+    "sideWidth": 320,
+    "ranks": "hero",
+    "rows": "tile"
+  },
+  "tiers": {
+    "view": "groups",
+    "grade": "shield",
+    "icon": 36
+  },
+  "match": {
+    "hero": "banner",
+    "tabStyle": "underline",
+    "tips": "card"
+  },
+  "draft": {
+    "steps": "bar"
+  },
+  "assets": {
+    "fundo": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1600\" height=\"1000\" viewBox=\"0 0 1600 1000\"><defs><radialGradient id=\"g\"><stop stop-color=\"#bb9af7\" stop-opacity=\".22\"/><stop offset=\"1\" stop-color=\"#bb9af7\" stop-opacity=\"0\"/></radialGradient></defs><ellipse cx=\"1000\" cy=\"1000\" rx=\"1000\" ry=\"420\" fill=\"url(#g)\"/><path d=\"M0 1000V820h90v-60h70v90h60v-150h90v120h80v-60h60v100h70v-190h60v-40h30v40h40v150h90v-80h80v120h70v-170h90v90h60v-130h80v160h70v-60h90v110h70v-150h80v90h60v-40h70v110h60v170z\" fill=\"#20222f\" opacity=\".75\"/><g fill=\"#e0af68\" opacity=\".35\"><path d=\"M250 730h8v10h-8zM270 760h8v10h-8zM600 690h8v10h-8zM620 730h8v10h-8zM930 780h8v10h-8zM1130 720h8v10h-8zM1150 760h8v10h-8zM1360 800h8v10h-8z\"/></g></svg>"
+  },
+  "effects": {
+    "background": "var(--asset-fundo)",
+    "primaryBg": "#7aa2f7",
+    "primaryText": "#07070a",
+    "buttonBg": "#262a3f",
+    "buttonBorder": "#404b72",
+    "topbarBg": "#16161e"
+  },
+  "overlay": {
+    "style": {
+      "skin": "glass",
+      "radius": 8,
+      "bg": "#16161e"
+    },
+    "widgets": {
+      "cs": {
+        "variant": "bar",
+        "versus": "bars"
+      },
+      "scout": {
+        "variant": "cards"
+      },
+      "inhib": {
+        "variant": "ring"
+      },
+      "lane": {
+        "variant": "pill"
+      },
+      "offer": {
+        "variant": "banner"
+      }
+    }
+  }
+}
