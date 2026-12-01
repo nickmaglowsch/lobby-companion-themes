@@ -80,6 +80,7 @@
     "icon": 32
   },
   "match": {
+    "cards": "number",
     "hero": "card",
     "tabStyle": "pill",
     "tips": "card"
