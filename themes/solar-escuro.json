@@ -1,0 +1,113 @@
+{
+  "format": "lobby-companion-theme/1",
+  "id": "solar-escuro",
+  "name": "Solar Escuro",
+  "author": "Lobby Companion",
+  "description": "Azul-petróleo com tons solares, para horas a fio. Paleta inspirada no Solarized Dark, sem afiliação.",
+  "colors": {
+    "bg": "#002b36",
+    "panel": "#073642",
+    "panel2": "#03303b",
+    "line": "#14505e",
+    "active": "#0f4653",
+    "text": "#eee8d5",
+    "muted": "#93a1a1",
+    "accent": "#3ba9a0",
+    "accentDim": "#1b6466",
+    "onAccent": "#000b0e",
+    "good": "#91a31a",
+    "bad": "#e87876",
+    "warn": "#bc951a",
+    "physical": "#dc8561",
+    "magic": "#4da0da",
+    "mixed": "#9296d3",
+    "trueDamage": "#eee8d5",
+    "ally": "#3ba9a0",
+    "enemy": "#e87876",
+    "tierS": "#bc951a",
+    "tierA": "#3ba9a0",
+    "tierB": "#4da0da",
+    "tierC": "#9296d3",
+    "tierD": "#e87876",
+    "prismatic": "#9296d3",
+    "goldCard": "#bc951a",
+    "silver": "#c0c8d0",
+    "build": "#dc8561",
+    "iron": "#a39e98",
+    "bronze": "#c48a5c",
+    "silverRank": "#b8c4cc",
+    "goldRank": "#bc951a",
+    "platinum": "#3ba9a0",
+    "emerald": "#91a31a",
+    "diamond": "#4da0da",
+    "master": "#9296d3",
+    "grandmaster": "#e87876",
+    "challenger": "#7fd8f5"
+  },
+  "shape": {
+    "radius": 4,
+    "control": 3,
+    "icon": 4,
+    "pill": 4
+  },
+  "type": {
+    "headTransform": "none",
+    "headSpacing": 0,
+    "headWeight": 600,
+    "headColor": "#b58900"
+  },
+  "app": {
+    "nav": "side",
+    "navStyle": "block",
+    "navIcons": "both",
+    "railWidth": 152,
+    "window": [
+      980,
+      720
+    ]
+  },
+  "home": {
+    "sideWidth": 300,
+    "ranks": "stack"
+  },
+  "tiers": {
+    "view": "table",
+    "grade": "badge",
+    "icon": 24
+  },
+  "match": {
+    "hero": "bar",
+    "tabStyle": "block",
+    "tips": "edge",
+    "chart": "line"
+  },
+  "draft": {
+    "steps": "bar"
+  },
+  "effects": {
+    "primaryBg": "#3ba9a0",
+    "primaryText": "#000b0e",
+    "buttonBg": "#0b3e4b",
+    "buttonBorder": "#1d646d",
+    "topbarBg": "#03303b"
+  },
+  "overlay": {
+    "style": {
+      "skin": "edge",
+      "radius": 3,
+      "bg": "#03303b"
+    },
+    "widgets": {
+      "cs": {
+        "variant": "stack",
+        "versus": "bars"
+      },
+      "inhib": {
+        "variant": "box"
+      },
+      "lane": {
+        "variant": "bar"
+      }
+    }
+  }
+}
