@@ -63,3 +63,4 @@ export function autoErrors(t) {
   if (written > MAX_WIDGET_LETTERS) errors.push("the overlay widgets write too much text");
   return errors;
 }
+// teste
