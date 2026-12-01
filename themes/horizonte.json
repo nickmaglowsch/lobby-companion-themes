@@ -1,0 +1,122 @@
+{
+  "format": "lobby-companion-theme/1",
+  "id": "horizonte",
+  "name": "Horizonte",
+  "author": "Lobby Companion",
+  "description": "Fim de tarde: pêssego e coral sobre vinho escuro, com o sol baixo. Paleta inspirada no Horizon, sem afiliação.",
+  "colors": {
+    "bg": "#1c1e26",
+    "panel": "#252732",
+    "panel2": "#16181f",
+    "line": "#3a3c4a",
+    "active": "#363845",
+    "text": "#e8dcd8",
+    "muted": "#b3a6a6",
+    "accent": "#fab795",
+    "accentDim": "#806358",
+    "onAccent": "#07080a",
+    "good": "#29d398",
+    "bad": "#ea6080",
+    "warn": "#fac29a",
+    "physical": "#f09483",
+    "magic": "#26bbd9",
+    "mixed": "#b877db",
+    "trueDamage": "#e8dcd8",
+    "ally": "#59e1e3",
+    "enemy": "#ea6080",
+    "tierS": "#fac29a",
+    "tierA": "#29d398",
+    "tierB": "#26bbd9",
+    "tierC": "#b877db",
+    "tierD": "#ea6080",
+    "prismatic": "#b877db",
+    "goldCard": "#fac29a",
+    "silver": "#c0c8d0",
+    "build": "#f09483",
+    "iron": "#a39e98",
+    "bronze": "#c48a5c",
+    "silverRank": "#b8c4cc",
+    "goldRank": "#fac29a",
+    "platinum": "#59e1e3",
+    "emerald": "#29d398",
+    "diamond": "#26bbd9",
+    "master": "#b877db",
+    "grandmaster": "#ea6080",
+    "challenger": "#7fd8f5"
+  },
+  "shape": {
+    "radius": 8,
+    "control": 6,
+    "icon": 6,
+    "pill": 8,
+    "gap": 1.1
+  },
+  "type": {
+    "headTransform": "none",
+    "headSpacing": 0,
+    "headScale": 1.1,
+    "headColor": "#f09483"
+  },
+  "app": {
+    "navStyle": "underline",
+    "window": [
+      980,
+      720
+    ]
+  },
+  "home": {
+    "side": "right",
+    "sideWidth": 320,
+    "ranks": "hero",
+    "rows": "tile"
+  },
+  "tiers": {
+    "view": "groups",
+    "grade": "shield",
+    "icon": 36
+  },
+  "match": {
+    "hero": "banner",
+    "tabStyle": "underline",
+    "tips": "card"
+  },
+  "draft": {
+    "steps": "bar"
+  },
+  "assets": {
+    "fundo": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1600\" height=\"1000\" viewBox=\"0 0 1600 1000\"><defs><linearGradient id=\"s\" x2=\"0\" y2=\"1\"><stop stop-color=\"#fab795\"/><stop offset=\"1\" stop-color=\"#e95678\"/></linearGradient><radialGradient id=\"g\"><stop stop-color=\"#e95678\" stop-opacity=\".22\"/><stop offset=\"1\" stop-color=\"#e95678\" stop-opacity=\"0\"/></radialGradient></defs><ellipse cx=\"1150\" cy=\"900\" rx=\"900\" ry=\"420\" fill=\"url(#g)\"/><circle cx=\"1150\" cy=\"860\" r=\"190\" fill=\"url(#s)\" opacity=\".16\"/><path d=\"M0 870h1600v130H0z\" fill=\"#1c1e26\" opacity=\".7\"/><path d=\"M0 870h1600\" stroke=\"#fab795\" stroke-opacity=\".25\" stroke-width=\"2\"/></svg>"
+  },
+  "effects": {
+    "background": "var(--asset-fundo)",
+    "primaryBg": "#fab795",
+    "primaryText": "#07080a",
+    "buttonBg": "#2e303c",
+    "buttonBorder": "#64575b",
+    "topbarBg": "#16181f"
+  },
+  "overlay": {
+    "style": {
+      "skin": "glass",
+      "radius": 8,
+      "bg": "#16181f"
+    },
+    "widgets": {
+      "cs": {
+        "variant": "bar",
+        "versus": "bars"
+      },
+      "scout": {
+        "variant": "cards"
+      },
+      "inhib": {
+        "variant": "ring"
+      },
+      "lane": {
+        "variant": "pill"
+      },
+      "offer": {
+        "variant": "banner"
+      }
+    }
+  }
+}
