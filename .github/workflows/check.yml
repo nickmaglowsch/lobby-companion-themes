@@ -1,33 +1,41 @@
-name: check
+name: theme
 
-# Checks the themes of a pull request and pictures every screen of each one for the review.
-# `pull_request` (never `pull_request_target`): read-only token and no secrets. The scripts come from the
-# base branch; what the pull request brings is only read as data.
+# Checks a theme pull request, pictures it and, with everything fine, merges it with no one approving.
+#
+# `pull_request_target`: this file and the scripts are always the ones of main, never the ones of the pull
+# request. Nothing of the pull request is checked out or run: its only file is read from the API as data
+# (scripts/gate.mjs). Only the `merge` job can write, and it does not open the theme in a browser.
+# No cache here: what a pull request produces must not reach the other workflows.
 on:
-  pull_request:
+  pull_request_target:
+    types: [opened, synchronize, reopened, ready_for_review]
+    branches: [main]
 
-permissions:
-  contents: read
+permissions: {}
 
 concurrency:
-  group: check-${{ github.event.pull_request.number }}
+  group: theme-${{ github.event.pull_request.number }}
   cancel-in-progress: true
+
+env:
+  PR: ${{ github.event.pull_request.number }}
+  HEAD_SHA: ${{ github.event.pull_request.head.sha }}
 
 jobs:
   check:
+    if: ${{ !github.event.pull_request.draft }}
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pull-requests: read
     outputs:
-      ids: ${{ steps.ids.outputs.ids }}
+      verdict: ${{ steps.gate.outputs.verdict }}
+      id: ${{ steps.gate.outputs.id }}
+      picture: ${{ steps.gate.outputs.picture }}
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: ${{ github.event.pull_request.base.sha }}
-          path: base
-          persist-credentials: false
-      - uses: actions/checkout@v4
-        with:
-          path: pr
-          fetch-depth: 0
+          ref: main
           persist-credentials: false
       - id: app
         env:
@@ -42,43 +50,31 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 24
-      - id: ids
+      - id: gate
         env:
-          BASE: ${{ github.event.pull_request.base.sha }}
-          MAINTAINER: ${{ github.event.pull_request.author_association == 'OWNER' || github.event.pull_request.author_association == 'MEMBER' || github.event.pull_request.author_association == 'COLLABORATOR' }}
-        run: |
-          # What the pull request changes since it left the base branch.
-          git -C pr merge-base "$BASE" HEAD > merge-base.txt
-          node base/scripts/pr.mjs pr "$(cat merge-base.txt)" > ids.txt
-          echo "ids=$(tr '\n' ' ' < ids.txt)" >> "$GITHUB_OUTPUT"
-      - name: Themes
-        env:
-          APP: app
-          IDS: ${{ steps.ids.outputs.ids }}
-        run: |
-          code=0
-          node base/scripts/store.mjs check --dir pr/themes $IDS > report.txt || code=$?
-          cat report.txt
-          { echo '```'; cat report.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
-          exit $code
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/gate.mjs check
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: work
+          path: work
+          if-no-files-found: ignore
 
   pictures:
     needs: check
-    if: needs.check.outputs.ids != ''
+    if: needs.check.outputs.picture == 'true'
     # Windows: it has the fonts of the players' machines.
     runs-on: windows-latest
+    permissions:
+      contents: read
     defaults:
       run:
         shell: bash
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: ${{ github.event.pull_request.base.sha }}
-          path: base
-          persist-credentials: false
-      - uses: actions/checkout@v4
-        with:
-          path: pr
+          ref: main
           persist-credentials: false
       - id: app
         env:
@@ -93,14 +89,75 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 24
+      - uses: actions/download-artifact@v4
+        with:
+          name: work
+          path: work
       - run: npm ci --ignore-scripts
         working-directory: app
-      - env:
-          APP: app
-          IDS: ${{ needs.check.outputs.ids }}
-        run: node base/scripts/shots.mjs shots --dir pr/themes --review $IDS
+      # From here on there is no token in the environment: the page with the theme runs in this step.
+      - run: node scripts/shots.mjs shots --dir work/theme --review
       - uses: actions/upload-artifact@v4
         with:
           name: pictures
           path: shots
           if-no-files-found: ignore
+
+  merge:
+    needs: [check, pictures]
+    if: ${{ !cancelled() && needs.check.outputs.verdict == 'ok' && (needs.pictures.result == 'success' || (needs.check.outputs.picture == 'false' && needs.pictures.result == 'skipped')) }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+      actions: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - id: app
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: echo "tag=$(gh api repos/nickmaglowsch/lobby-companion/releases/latest --jq .tag_name)" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v4
+        with:
+          repository: nickmaglowsch/lobby-companion
+          ref: ${{ steps.app.outputs.tag }}
+          path: app
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/gate.mjs merge
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/gate.mjs report
+
+  # Tells the author why it was not merged.
+  report:
+    needs: [check, pictures, merge]
+    if: ${{ !cancelled() && (needs.check.result == 'failure' || needs.pictures.result == 'failure' || needs.merge.result == 'failure') }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - if: needs.check.result == 'failure'
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: work
+          path: work
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/gate.mjs report

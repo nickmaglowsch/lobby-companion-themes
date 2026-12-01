@@ -7,17 +7,17 @@ on:
     branches: [main]
   workflow_dispatch:
 
-permissions:
-  contents: read
-  pages: write
-  id-token: write
+permissions: {}
 
 concurrency:
   group: pages
   cancel-in-progress: false
 
 jobs:
+  # It opens the themes in a browser: nothing here can write.
   build:
+    permissions:
+      contents: read
     # Windows: it has the fonts of the players' machines.
     runs-on: windows-latest
     defaults:
@@ -43,6 +43,8 @@ jobs:
         with:
           node-version: 24
       - name: Themes
+        # Only a report: a bad theme is left out of the catalog, it does not stop the others.
+        continue-on-error: true
         run: node scripts/store.mjs check
       # Pictures already taken: the name of each one carries the content of the theme.
       - uses: actions/cache@v4
@@ -61,13 +63,15 @@ jobs:
           cp -r site out
           node scripts/store.mjs build out --shots shots
           node scripts/copy-shots.mjs shots out
-      - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
           path: out
 
   deploy:
     needs: build
+    permissions:
+      pages: write
+      id-token: write
     runs-on: ubuntu-latest
     environment:
       name: github-pages

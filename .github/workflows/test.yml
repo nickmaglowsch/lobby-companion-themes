@@ -1,0 +1,34 @@
+name: test
+
+# Tests of the automatic rules (scripts/). Runs on what is pushed and on pull requests, with no write access.
+on:
+  push:
+    branches: [main]
+    paths: ["scripts/**", ".github/workflows/**"]
+  pull_request:
+    paths: ["scripts/**", ".github/workflows/**", "owners.json", "blocked.json"]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - id: app
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: echo "tag=$(gh api repos/nickmaglowsch/lobby-companion/releases/latest --jq .tag_name)" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v4
+        with:
+          repository: nickmaglowsch/lobby-companion
+          ref: ${{ steps.app.outputs.tag }}
+          path: app
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: node scripts/test.mjs

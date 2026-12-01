@@ -80,12 +80,11 @@ function dates(id) {
 }
 
 function build(out, shots) {
-  const all = readAll(join(ROOT, "themes"));
-  const bad = all.filter((x) => x.errors.length);
-  if (bad.length) {
-    for (const x of bad) console.error(`${x.id}: ${x.errors.join("; ")}`);
-    process.exit(1);
-  }
+  const read = readAll(join(ROOT, "themes"));
+  // One bad theme (two with the same name merged at once, a rule of a newer app) must not stop the others.
+  for (const x of read) if (x.errors.length) console.log(`::warning::left out of the store: ${x.id}`);
+  const all = read.filter((x) => !x.errors.length);
+  if (!all.length) process.exit(1);
   mkdirSync(join(out, "themes"), { recursive: true });
   const themes = all.map(({ id, theme: t }) => {
     const text = canonical(t);
