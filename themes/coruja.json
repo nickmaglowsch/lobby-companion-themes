@@ -1,0 +1,123 @@
+{
+  "format": "lobby-companion-theme/1",
+  "id": "coruja",
+  "name": "Coruja",
+  "author": "Lobby Companion",
+  "description": "Madrugada azul, lua cheia e estrelas, para quem joga tarde. Paleta inspirada no Night Owl, sem afiliação.",
+  "colors": {
+    "bg": "#011627",
+    "panel": "#0b2136",
+    "panel2": "#01111d",
+    "line": "#1d3b53",
+    "active": "#15324d",
+    "text": "#d6deeb",
+    "muted": "#8ba5bd",
+    "accent": "#82aaff",
+    "accentDim": "#3b5988",
+    "onAccent": "#00060a",
+    "good": "#7fe06b",
+    "bad": "#ef5350",
+    "warn": "#ffcb6b",
+    "physical": "#f78c6c",
+    "magic": "#82aaff",
+    "mixed": "#c792ea",
+    "trueDamage": "#d6deeb",
+    "ally": "#7fdbca",
+    "enemy": "#ef5350",
+    "tierS": "#ffcb6b",
+    "tierA": "#7fe06b",
+    "tierB": "#82aaff",
+    "tierC": "#c792ea",
+    "tierD": "#ef5350",
+    "prismatic": "#c792ea",
+    "goldCard": "#ffcb6b",
+    "silver": "#c0c8d0",
+    "build": "#f78c6c",
+    "iron": "#a39e98",
+    "bronze": "#c48a5c",
+    "silverRank": "#b8c4cc",
+    "goldRank": "#ffcb6b",
+    "platinum": "#7fdbca",
+    "emerald": "#7fe06b",
+    "diamond": "#82aaff",
+    "master": "#c792ea",
+    "grandmaster": "#ef5350",
+    "challenger": "#7fd8f5"
+  },
+  "shape": {
+    "radius": 16,
+    "control": 10,
+    "icon": 12,
+    "pill": 20,
+    "gap": 1.15
+  },
+  "type": {
+    "headTransform": "none",
+    "headSpacing": 0,
+    "headScale": 1.12,
+    "headWeight": 600,
+    "headColor": "#c792ea"
+  },
+  "app": {
+    "nav": "side",
+    "navStyle": "pill",
+    "navIcons": "both",
+    "railWidth": 156,
+    "window": [
+      1000,
+      740
+    ]
+  },
+  "home": {
+    "sideWidth": 310,
+    "ranks": "stack",
+    "rows": "tile"
+  },
+  "tiers": {
+    "view": "rows",
+    "grade": "badge",
+    "icon": 32
+  },
+  "match": {
+    "hero": "card",
+    "tabStyle": "pill",
+    "tips": "card"
+  },
+  "draft": {
+    "steps": "dots"
+  },
+  "assets": {
+    "fundo": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1600\" height=\"1000\" viewBox=\"0 0 1600 1000\"><defs><radialGradient id=\"g\"><stop stop-color=\"#82aaff\" stop-opacity=\".2\"/><stop offset=\"1\" stop-color=\"#82aaff\" stop-opacity=\"0\"/></radialGradient></defs><circle cx=\"1330\" cy=\"850\" r=\"420\" fill=\"url(#g)\"/><circle cx=\"1330\" cy=\"850\" r=\"80\" fill=\"#d6deeb\" opacity=\".14\"/><circle cx=\"1304\" cy=\"828\" r=\"14\" fill=\"#011627\" opacity=\".2\"/><circle cx=\"1360\" cy=\"872\" r=\"20\" fill=\"#011627\" opacity=\".18\"/><g fill=\"#d6deeb\" opacity=\".4\"><circle cx=\"140\" cy=\"220\" r=\"1.4\"/><circle cx=\"330\" cy=\"120\" r=\"1.9\"/><circle cx=\"520\" cy=\"340\" r=\"2.4\"/><circle cx=\"700\" cy=\"90\" r=\"1.4\"/><circle cx=\"880\" cy=\"260\" r=\"1.9\"/><circle cx=\"1040\" cy=\"130\" r=\"2.4\"/><circle cx=\"1220\" cy=\"320\" r=\"1.4\"/><circle cx=\"1390\" cy=\"80\" r=\"1.9\"/><circle cx=\"1500\" cy=\"260\" r=\"2.4\"/><circle cx=\"240\" cy=\"480\" r=\"1.4\"/><circle cx=\"640\" cy=\"540\" r=\"1.9\"/><circle cx=\"980\" cy=\"470\" r=\"2.4\"/><circle cx=\"1320\" cy=\"520\" r=\"1.4\"/><circle cx=\"1460\" cy=\"640\" r=\"1.9\"/><circle cx=\"90\" cy=\"700\" r=\"2.4\"/></g></svg>"
+  },
+  "effects": {
+    "background": "var(--asset-fundo)",
+    "primaryBg": "#82aaff",
+    "primaryText": "#00060a",
+    "buttonBg": "#102a42",
+    "buttonBorder": "#335379",
+    "topbarBg": "#01111d",
+    "shadow": "0 2px 12px rgb(0 0 0 / 0.25)"
+  },
+  "overlay": {
+    "style": {
+      "skin": "flat",
+      "radius": 14,
+      "bg": "#01111d"
+    },
+    "widgets": {
+      "cs": {
+        "variant": "ring",
+        "versus": "chips"
+      },
+      "scout": {
+        "variant": "cards"
+      },
+      "inhib": {
+        "variant": "pill"
+      },
+      "lane": {
+        "variant": "pill"
+      }
+    }
+  }
+}
