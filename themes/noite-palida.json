@@ -1,0 +1,118 @@
+{
+  "format": "lobby-companion-theme/1",
+  "id": "noite-palida",
+  "name": "Noite Pálida",
+  "author": "Lobby Companion",
+  "description": "Roxo-acinzentado suave, cantos redondos e tons pastel. Paleta inspirada no Palenight, sem afiliação.",
+  "colors": {
+    "bg": "#292d3e",
+    "panel": "#32374d",
+    "panel2": "#232738",
+    "line": "#444a66",
+    "active": "#414863",
+    "text": "#dfe3f5",
+    "muted": "#a9b0cc",
+    "accent": "#c792ea",
+    "accentDim": "#705a8b",
+    "onAccent": "#0a0b10",
+    "good": "#c3e88d",
+    "bad": "#f27f86",
+    "warn": "#ffcb6b",
+    "physical": "#f78c6c",
+    "magic": "#82aaff",
+    "mixed": "#c792ea",
+    "trueDamage": "#dfe3f5",
+    "ally": "#89ddff",
+    "enemy": "#f27f86",
+    "tierS": "#ffcb6b",
+    "tierA": "#c3e88d",
+    "tierB": "#82aaff",
+    "tierC": "#c792ea",
+    "tierD": "#f27f86",
+    "prismatic": "#c792ea",
+    "goldCard": "#ffcb6b",
+    "silver": "#c0c8d0",
+    "build": "#f78c6c",
+    "iron": "#a39e98",
+    "bronze": "#c58c5f",
+    "silverRank": "#b8c4cc",
+    "goldRank": "#ffcb6b",
+    "platinum": "#89ddff",
+    "emerald": "#c3e88d",
+    "diamond": "#82aaff",
+    "master": "#c792ea",
+    "grandmaster": "#f27f86",
+    "challenger": "#7fd8f5"
+  },
+  "shape": {
+    "radius": 10,
+    "control": 8,
+    "icon": 8,
+    "pill": 10,
+    "gap": 1.1
+  },
+  "type": {
+    "headTransform": "none",
+    "headSpacing": 0,
+    "headScale": 1.08,
+    "headColor": "#89ddff"
+  },
+  "app": {
+    "navStyle": "pill",
+    "navIcons": "both",
+    "window": [
+      980,
+      720
+    ]
+  },
+  "home": {
+    "sideWidth": 310,
+    "ranks": "hero"
+  },
+  "tiers": {
+    "view": "cards",
+    "grade": "hex",
+    "icon": 36
+  },
+  "match": {
+    "hero": "card",
+    "tabStyle": "pill",
+    "tips": "edge"
+  },
+  "draft": {
+    "steps": "pill"
+  },
+  "effects": {
+    "background": "radial-gradient(820px 460px at 92% 0%, #82aaff24, transparent 70%)",
+    "primaryBg": "#c792ea",
+    "primaryText": "#0a0b10",
+    "buttonBg": "#3a4058",
+    "buttonBorder": "#615a83",
+    "topbarBg": "#232738"
+  },
+  "overlay": {
+    "style": {
+      "skin": "flat",
+      "radius": 10,
+      "bg": "#232738"
+    },
+    "widgets": {
+      "cs": {
+        "variant": "stack",
+        "versus": "chips"
+      },
+      "item": {
+        "variant": "row"
+      },
+      "scout": {
+        "variant": "compact"
+      },
+      "inhib": {
+        "variant": "pill"
+      },
+      "lane": {
+        "variant": "pill"
+      }
+    }
+  }
+}
