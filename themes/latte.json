@@ -1,0 +1,131 @@
+{
+  "format": "lobby-companion-theme/1",
+  "id": "latte",
+  "name": "Latte",
+  "author": "Lobby Companion",
+  "description": "Pastéis sobre leite, claro e arredondado. Paleta inspirada no Catppuccin Latte, sem afiliação.",
+  "colors": {
+    "bg": "#eff1f5",
+    "panel": "#ffffff",
+    "panel2": "#e6e9ef",
+    "line": "#ccd0da",
+    "active": "#dce0e8",
+    "text": "#33364a",
+    "muted": "#5c5f77",
+    "accent": "#8538ea",
+    "accentDim": "#bf9ef0",
+    "onAccent": "#ffffff",
+    "good": "#2f7620",
+    "bad": "#ce0f38",
+    "warn": "#8f5b13",
+    "physical": "#b24608",
+    "magic": "#1c5ee1",
+    "mixed": "#8538ea",
+    "trueDamage": "#33364a",
+    "ally": "#127277",
+    "enemy": "#ce0f38",
+    "tierS": "#8f5b13",
+    "tierA": "#2f7620",
+    "tierB": "#1c5ee1",
+    "tierC": "#8538ea",
+    "tierD": "#ce0f38",
+    "prismatic": "#8538ea",
+    "goldCard": "#8f5b13",
+    "silver": "#686c70",
+    "build": "#b24608",
+    "iron": "#75726d",
+    "bronze": "#956946",
+    "silverRank": "#6e767a",
+    "goldRank": "#8f5b13",
+    "platinum": "#127277",
+    "emerald": "#2f7620",
+    "diamond": "#1c5ee1",
+    "master": "#8538ea",
+    "grandmaster": "#ce0f38",
+    "challenger": "#477989"
+  },
+  "shape": {
+    "radius": 16,
+    "control": 10,
+    "icon": 12,
+    "pill": 20,
+    "gap": 1.15
+  },
+  "type": {
+    "headTransform": "none",
+    "headSpacing": 0,
+    "headScale": 1.12,
+    "headWeight": 600,
+    "headColor": "#33364a"
+  },
+  "app": {
+    "nav": "side",
+    "navStyle": "pill",
+    "navIcons": "both",
+    "railWidth": 156,
+    "window": [
+      1000,
+      740
+    ],
+    "scheme": "light"
+  },
+  "home": {
+    "sideWidth": 310,
+    "ranks": "stack",
+    "rows": "tile"
+  },
+  "tiers": {
+    "view": "rows",
+    "grade": "badge",
+    "icon": 32
+  },
+  "match": {
+    "hero": "card",
+    "tabStyle": "pill",
+    "tips": "card"
+  },
+  "draft": {
+    "steps": "dots"
+  },
+  "effects": {
+    "primaryBg": "#8538ea",
+    "primaryText": "#ffffff",
+    "buttonBg": "#ffffff",
+    "buttonBorder": "#c3bedc",
+    "topbarBg": "#e6e9ef",
+    "shadow": "0 2px 10px rgb(30 30 60 / 0.07)",
+    "dialogShadow": "0 18px 50px rgb(20 30 50 / 0.25)"
+  },
+  "overlay": {
+    "style": {
+      "skin": "flat",
+      "radius": 14,
+      "bg": "#1e1e2e",
+      "border": "#6294f8",
+      "text": "#f5f7fa",
+      "muted": "#a0a8b4",
+      "accent": "#b380f5",
+      "good": "#53aa40",
+      "bad": "#e5748c",
+      "ally": "#41a6ab",
+      "enemy": "#e5748c",
+      "gold": "#df8e1d"
+    },
+    "widgets": {
+      "cs": {
+        "variant": "ring",
+        "versus": "chips"
+      },
+      "scout": {
+        "variant": "cards"
+      },
+      "inhib": {
+        "variant": "pill"
+      },
+      "lane": {
+        "variant": "pill"
+      }
+    }
+  },
+  "overlayCss": "[data-ui=\"o-scout\"], [data-ui=\"o-cards\"], [data-ui=\"o-offer\"], [data-ui=\"o-cs\"] { --rank-iron: #b0a8a0; --rank-bronze: #d09a70; --rank-silver: #c8d2d8; --rank-gold: #df8e1d; --rank-platinum: #41a6ab; --rank-emerald: #53aa40; --rank-diamond: #6294f8; --rank-master: #b380f5; --rank-grandmaster: #e5748c; --rank-challenger: #8fe0ff; --prismatic: #b380f5; --card-gold: #df8e1d; --card-silver: #c8d2d8; --build: #fe6710; --good: #53aa40; --bad: #e5748c; }"
+}
