@@ -1,0 +1,120 @@
+{
+  "format": "lobby-companion-theme/1",
+  "id": "moca",
+  "name": "Moca",
+  "author": "Lobby Companion",
+  "description": "Pastéis sobre café escuro, tudo macio. Paleta inspirada no Catppuccin Mocha, sem afiliação.",
+  "colors": {
+    "bg": "#1e1e2e",
+    "panel": "#27283b",
+    "panel2": "#181825",
+    "line": "#3b3d52",
+    "active": "#45475a",
+    "text": "#dce2f7",
+    "muted": "#a6adc8",
+    "accent": "#cba6f7",
+    "accentDim": "#6c5b88",
+    "onAccent": "#08080c",
+    "good": "#a6e3a1",
+    "bad": "#f38ba8",
+    "warn": "#f9e2af",
+    "physical": "#fab387",
+    "magic": "#89b4fa",
+    "mixed": "#cba6f7",
+    "trueDamage": "#dce2f7",
+    "ally": "#94e2d5",
+    "enemy": "#f38ba8",
+    "tierS": "#f9e2af",
+    "tierA": "#a6e3a1",
+    "tierB": "#89b4fa",
+    "tierC": "#cba6f7",
+    "tierD": "#f38ba8",
+    "prismatic": "#cba6f7",
+    "goldCard": "#f9e2af",
+    "silver": "#c0c8d0",
+    "build": "#fab387",
+    "iron": "#a39e98",
+    "bronze": "#c48a5c",
+    "silverRank": "#b8c4cc",
+    "goldRank": "#f9e2af",
+    "platinum": "#94e2d5",
+    "emerald": "#a6e3a1",
+    "diamond": "#89b4fa",
+    "master": "#cba6f7",
+    "grandmaster": "#f38ba8",
+    "challenger": "#7fd8f5"
+  },
+  "shape": {
+    "radius": 16,
+    "control": 10,
+    "icon": 12,
+    "pill": 20,
+    "gap": 1.15
+  },
+  "type": {
+    "headTransform": "none",
+    "headSpacing": 0,
+    "headScale": 1.12,
+    "headWeight": 600,
+    "headColor": "#f5c2e7"
+  },
+  "app": {
+    "nav": "side",
+    "navStyle": "pill",
+    "navIcons": "both",
+    "railWidth": 156,
+    "window": [
+      1000,
+      740
+    ]
+  },
+  "home": {
+    "sideWidth": 310,
+    "ranks": "stack",
+    "rows": "tile"
+  },
+  "tiers": {
+    "view": "rows",
+    "grade": "badge",
+    "icon": 32
+  },
+  "match": {
+    "hero": "card",
+    "tabStyle": "pill",
+    "tips": "card"
+  },
+  "draft": {
+    "steps": "dots"
+  },
+  "effects": {
+    "background": "radial-gradient(820px 460px at 92% 0%, #cba6f724, transparent 70%)",
+    "primaryBg": "#cba6f7",
+    "primaryText": "#08080c",
+    "buttonBg": "#36384b",
+    "buttonBorder": "#5b5476",
+    "topbarBg": "#181825",
+    "shadow": "0 2px 12px rgb(0 0 0 / 0.25)"
+  },
+  "overlay": {
+    "style": {
+      "skin": "flat",
+      "radius": 14,
+      "bg": "#181825"
+    },
+    "widgets": {
+      "cs": {
+        "variant": "ring",
+        "versus": "chips"
+      },
+      "scout": {
+        "variant": "cards"
+      },
+      "inhib": {
+        "variant": "pill"
+      },
+      "lane": {
+        "variant": "pill"
+      }
+    }
+  }
+}
