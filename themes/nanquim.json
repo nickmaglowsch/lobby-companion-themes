@@ -1,0 +1,127 @@
+{
+  "format": "lobby-companion-theme/1",
+  "id": "nanquim",
+  "name": "Nanquim",
+  "author": "Lobby Companion",
+  "description": "Jornal: papel, tinta preta e um único vermelho, com letras serifadas e sem enfeite.",
+  "colors": {
+    "bg": "#f4f0e6",
+    "panel": "#faf7ef",
+    "panel2": "#ebe5d6",
+    "line": "#cfc6b2",
+    "active": "#e3dac6",
+    "text": "#161412",
+    "muted": "#5a5348",
+    "accent": "#a3180f",
+    "accentDim": "#9b907b",
+    "onAccent": "#ffffff",
+    "good": "#17603f",
+    "bad": "#c22a1c",
+    "warn": "#7d5200",
+    "physical": "#97480f",
+    "magic": "#285a94",
+    "mixed": "#6d4590",
+    "trueDamage": "#4a443a",
+    "ally": "#285a94",
+    "enemy": "#b3261e",
+    "tierS": "#a3180f",
+    "tierA": "#7d5200",
+    "tierB": "#17603f",
+    "tierC": "#285a94",
+    "tierD": "#5a5348",
+    "prismatic": "#6d3a9c",
+    "goldCard": "#7d5800",
+    "silver": "#565f66",
+    "build": "#97480f",
+    "iron": "#5f594f",
+    "bronze": "#84502c",
+    "silverRank": "#565f66",
+    "goldRank": "#7d5800",
+    "platinum": "#176a5e",
+    "emerald": "#17603f",
+    "diamond": "#3552a3",
+    "master": "#73309e",
+    "grandmaster": "#a3180f",
+    "challenger": "#13658c"
+  },
+  "shape": {
+    "radius": 0,
+    "control": 0,
+    "icon": 0,
+    "pill": 0,
+    "border": 1,
+    "gap": 1.1
+  },
+  "type": {
+    "family": "Cambria, \"Times New Roman\", serif",
+    "headTransform": "none",
+    "headSpacing": -0.01,
+    "headScale": 1.25,
+    "headWeight": 700,
+    "headColor": "#161412",
+    "scale": 0.97
+  },
+  "effects": {
+    "dialogShadow": "6px 6px 0 rgb(22 20 18 / 0.25)",
+    "primaryBg": "#161412",
+    "primaryText": "#faf7ef",
+    "buttonBg": "#faf7ef",
+    "buttonBorder": "#9b907b",
+    "topbarBg": "#f4f0e6"
+  },
+  "app": {
+    "scheme": "light",
+    "navStyle": "underline",
+    "window": [
+      980,
+      720
+    ]
+  },
+  "home": {
+    "sideWidth": 300,
+    "ranks": "columns",
+    "rows": "row",
+    "chart": "line"
+  },
+  "tiers": {
+    "view": "table",
+    "grade": "text",
+    "icon": 26
+  },
+  "match": {
+    "hero": "bar",
+    "tabStyle": "underline",
+    "tips": "plain",
+    "chart": "line"
+  },
+  "draft": {
+    "steps": "bar"
+  },
+  "overlay": {
+    "style": {
+      "skin": "flat",
+      "bg": "#1a1815",
+      "border": "#faf7ef",
+      "text": "#faf7ef",
+      "muted": "#c9c1b0",
+      "accent": "#ff7a6b",
+      "good": "#86d6a8",
+      "bad": "#ff8a7d",
+      "ally": "#92c2f5",
+      "enemy": "#ff8a7d",
+      "gold": "#f0c674",
+      "radius": 0,
+      "family": "Cambria, serif"
+    },
+    "widgets": {
+      "cs": {
+        "variant": "stack",
+        "versus": "table"
+      },
+      "graph": {
+        "variant": "line"
+      }
+    }
+  },
+  "overlayCss": "[data-ui=\"o-scout\"], [data-ui=\"o-cards\"], [data-ui=\"o-offer\"], [data-ui=\"o-cs\"] { --rank-iron: #b8b0a8; --rank-bronze: #d8a07a; --rank-silver: #c8d2d8; --rank-gold: #f0c674; --rank-platinum: #5fd0bc; --rank-emerald: #6fdc9c; --rank-diamond: #a0b8ff; --rank-master: #d9a0ff; --rank-grandmaster: #ff8a7d; --rank-challenger: #8fe0ff; --prismatic: #d0a8ff; --card-gold: #f0c674; --card-silver: #c8d2d8; --build: #ffb07a; --good: #86d6a8; --bad: #ff8a7d; }"
+}

@@ -1,0 +1,130 @@
+{
+  "format": "lobby-companion-theme/1",
+  "id": "mensageiro",
+  "name": "Mensageiro",
+  "author": "Lobby Companion",
+  "description": "Verde sobre cinza-petróleo, balões arredondados e papel de parede rabiscado. Inspirado no WhatsApp escuro; sem afiliação.",
+  "colors": {
+    "bg": "#0b141a",
+    "panel": "#1f2c33",
+    "panel2": "#17232a",
+    "line": "#2c3a42",
+    "active": "#2a3942",
+    "text": "#e9edef",
+    "muted": "#9fb0b9",
+    "accent": "#25d366",
+    "accentDim": "#34505a",
+    "onAccent": "#07130c",
+    "good": "#25d366",
+    "bad": "#ff6b74",
+    "warn": "#f2b94b",
+    "physical": "#f0965a",
+    "magic": "#53bdeb",
+    "mixed": "#b58cf0",
+    "trueDamage": "#e9edef",
+    "ally": "#53bdeb",
+    "enemy": "#ff7a82",
+    "tierS": "#f2c94c",
+    "tierA": "#25d366",
+    "tierB": "#53bdeb",
+    "tierC": "#9fb0b9",
+    "tierD": "#ff7a82",
+    "prismatic": "#c39bff",
+    "goldCard": "#f2c94c",
+    "silver": "#c3ced4",
+    "build": "#f0965a",
+    "iron": "#a6a29c",
+    "bronze": "#cf9164",
+    "silverRank": "#c3ced4",
+    "goldRank": "#f2c94c",
+    "platinum": "#3fd0b6",
+    "emerald": "#25d366",
+    "diamond": "#84a9ff",
+    "master": "#c987ff",
+    "grandmaster": "#ff7a6b",
+    "challenger": "#7fdcff"
+  },
+  "shape": {
+    "radius": 14,
+    "control": 10,
+    "icon": 50,
+    "pill": 20,
+    "border": 0,
+    "iconBorder": 0,
+    "gap": 1.1
+  },
+  "type": {
+    "headTransform": "none",
+    "headSpacing": 0,
+    "headScale": 1.08,
+    "headWeight": 600,
+    "headColor": "#e9edef"
+  },
+  "assets": {
+    "wallpaper": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1600\" height=\"1000\" viewBox=\"0 0 1600 1000\"><defs><pattern id=\"p\" width=\"240\" height=\"240\" patternUnits=\"userSpaceOnUse\"><g fill=\"none\" stroke=\"#17242b\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M22 34l24 24M46 34L22 58M19 52l9 9M40 61l9-9\"/><path d=\"M100 22l18 7v13c0 12-8 19-18 23-10-4-18-11-18-23V29z\"/><path d=\"M162 30l8 15 17 2-12 12 3 17-16-8-15 8 3-17-13-12 17-2z\"/><circle cx=\"216\" cy=\"108\" r=\"13\"/><path d=\"M216 101v8l6 4\"/><path d=\"M30 104h24l-4 12c-2 8-5 12-8 12s-6-4-8-12zM42 128v10M34 140h16\"/><path d=\"M109 144c-12-8-19-15-19-24 0-12 14-14 19-5 5-9 19-7 19 5 0 9-7 16-19 24z\"/><path d=\"M160 114h36v22h-18l-9 9v-9h-9z\"/><path d=\"M24 176l16-12 16 12v22H24z\"/><path d=\"M94 182l12-14 12 14-12 24zM94 182h24\"/><path d=\"M160 178c8-10 26-10 32 2-2 14-12 22-28 26 4-10-2-18-4-28z\"/><circle cx=\"220\" cy=\"200\" r=\"6\"/><circle cx=\"72\" cy=\"84\" r=\"4\"/><circle cx=\"140\" cy=\"90\" r=\"3\"/><circle cx=\"72\" cy=\"218\" r=\"4\"/><circle cx=\"140\" cy=\"222\" r=\"4\"/></g></pattern></defs><rect width=\"1600\" height=\"1000\" fill=\"url(#p)\"/></svg>"
+  },
+  "effects": {
+    "background": "var(--asset-wallpaper)",
+    "shadow": "0 1px 2px rgb(0 0 0 / 0.35)",
+    "dialogShadow": "0 16px 48px rgb(0 0 0 / 0.65)",
+    "primaryBg": "#25d366",
+    "primaryText": "#07130c",
+    "buttonBg": "#2a3942",
+    "buttonBorder": "#3a4a54",
+    "cardBorder": "transparent",
+    "topbarBg": "#1f2c33"
+  },
+  "app": {
+    "nav": "side",
+    "navStyle": "block",
+    "navIcons": "both",
+    "railWidth": 140,
+    "window": [
+      980,
+      720
+    ]
+  },
+  "home": {
+    "sideWidth": 320,
+    "ranks": "stack",
+    "rows": "tile"
+  },
+  "tiers": {
+    "view": "rows",
+    "icon": 36
+  },
+  "match": {
+    "hero": "card",
+    "tabStyle": "pill",
+    "tips": "card"
+  },
+  "draft": {
+    "steps": "dots"
+  },
+  "overlay": {
+    "style": {
+      "skin": "flat",
+      "bg": "#1f2c33",
+      "radius": 14,
+      "shadow": "0 1px 3px rgb(0 0 0 / 0.5)"
+    },
+    "widgets": {
+      "cs": {
+        "versus": "chips"
+      },
+      "item": {
+        "bg": "#005c4b",
+        "accent": "#7dffb0"
+      },
+      "scout": {
+        "variant": "cards"
+      },
+      "inhib": {
+        "variant": "pill"
+      },
+      "lane": {
+        "variant": "pill"
+      }
+    }
+  }
+}

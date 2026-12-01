@@ -1,0 +1,114 @@
+{
+  "format": "lobby-companion-theme/1",
+  "id": "fiorde",
+  "name": "Fiorde",
+  "author": "Lobby Companion",
+  "description": "Azul-gelo e cinza de inverno, calmo, com cartões macios e montanhas no rodapé.",
+  "colors": {
+    "bg": "#2b313d",
+    "panel": "#343b49",
+    "panel2": "#2f3542",
+    "line": "#434c5e",
+    "active": "#434c5e",
+    "text": "#eceff4",
+    "muted": "#b7c2d4",
+    "accent": "#88c0d0",
+    "accentDim": "#566580",
+    "onAccent": "#20252f",
+    "good": "#a9d18e",
+    "bad": "#e8808a",
+    "warn": "#ebcb8b",
+    "physical": "#e0a080",
+    "magic": "#8fb4e0",
+    "mixed": "#c5a0c8",
+    "trueDamage": "#eceff4",
+    "ally": "#88c0d0",
+    "enemy": "#ee8f98",
+    "tierS": "#ebcb8b",
+    "tierA": "#a9d18e",
+    "tierB": "#88c0d0",
+    "tierC": "#b7c2d4",
+    "tierD": "#e8808a",
+    "prismatic": "#cda8e0",
+    "goldCard": "#ebcb8b",
+    "silver": "#cfd6e2",
+    "build": "#e0a080",
+    "iron": "#b0aeb0",
+    "bronze": "#d0a080",
+    "silverRank": "#cfd6e2",
+    "goldRank": "#ebcb8b",
+    "platinum": "#8fd0c0",
+    "emerald": "#a9d18e",
+    "diamond": "#9fb8f0",
+    "master": "#cda8e0",
+    "grandmaster": "#ee8f98",
+    "challenger": "#a0dcf0"
+  },
+  "shape": {
+    "radius": 10,
+    "control": 8,
+    "icon": 8,
+    "pill": 16,
+    "gap": 1.1
+  },
+  "type": {
+    "headTransform": "none",
+    "headSpacing": 0,
+    "headScale": 1.1,
+    "headWeight": 600
+  },
+  "assets": {
+    "montanhas": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1600\" height=\"1000\" viewBox=\"0 0 1600 1000\"><path d=\"M0 1000V800L180 660 320 780 520 560 700 760 860 650 1060 820 1250 600 1420 760 1600 640V1000z\" fill=\"#343b49\" opacity=\".55\"/><path d=\"M0 1000V900L240 780 430 900 640 740 900 920 1120 800 1330 910 1600 780V1000z\" fill=\"#3b4353\" opacity=\".6\"/></svg>"
+  },
+  "effects": {
+    "background": "var(--asset-montanhas)",
+    "primaryBg": "#88c0d0",
+    "primaryText": "#20252f",
+    "buttonBg": "#3b4353",
+    "buttonBorder": "#4f5b70",
+    "topbarBg": "#2f3542"
+  },
+  "app": {
+    "nav": "side",
+    "navStyle": "pill",
+    "navIcons": "both",
+    "railWidth": 152,
+    "window": [
+      980,
+      720
+    ]
+  },
+  "home": {
+    "sideWidth": 300,
+    "ranks": "stack"
+  },
+  "tiers": {
+    "view": "rows",
+    "grade": "shield",
+    "icon": 30
+  },
+  "match": {
+    "hero": "card",
+    "tabStyle": "pill",
+    "tips": "edge"
+  },
+  "overlay": {
+    "style": {
+      "skin": "flat",
+      "bg": "#2b313d",
+      "radius": 8
+    },
+    "widgets": {
+      "cs": {
+        "variant": "stack",
+        "versus": "bars"
+      },
+      "inhib": {
+        "variant": "pill"
+      },
+      "lane": {
+        "variant": "pill"
+      }
+    }
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "format": "lobby-companion-theme/1",
+  "id": "fita-84",
+  "name": "Fita 84",
+  "author": "Lobby Companion",
+  "description": "Anos 80: pôr do sol em faixas, roxo, rosa e laranja.",
+  "colors": {
+    "bg": "#170b2b",
+    "panel": "#23123f",
+    "panel2": "#1c0e34",
+    "line": "#3d2465",
+    "active": "#42226f",
+    "text": "#fdeeff",
+    "muted": "#c3a6dd",
+    "accent": "#ff8a3c",
+    "accentDim": "#6b3a9a",
+    "onAccent": "#200a12",
+    "good": "#4de8d0",
+    "bad": "#ff4f8b",
+    "warn": "#ffd04d",
+    "physical": "#ff9d5c",
+    "magic": "#5cc4ff",
+    "mixed": "#d77bff",
+    "trueDamage": "#ffffff",
+    "ally": "#5cdcff",
+    "enemy": "#ff6ba0",
+    "tierS": "#ffd04d",
+    "tierA": "#ff8a3c",
+    "tierB": "#ff6ba0",
+    "tierC": "#c98bff",
+    "tierD": "#8fa0e8",
+    "prismatic": "#ff8af5",
+    "goldCard": "#ffd04d",
+    "silver": "#d5c9ee",
+    "build": "#ff9d5c",
+    "iron": "#b0a2bd",
+    "bronze": "#e0935c",
+    "silverRank": "#d5c9ee",
+    "goldRank": "#ffd04d",
+    "platinum": "#4de8d0",
+    "emerald": "#6cf09a",
+    "diamond": "#8fa8ff",
+    "master": "#d77bff",
+    "grandmaster": "#ff5c6c",
+    "challenger": "#7fe4ff"
+  },
+  "shape": {
+    "radius": 6,
+    "control": 4,
+    "icon": 4,
+    "pill": 4,
+    "gap": 1.1
+  },
+  "type": {
+    "family": "Bahnschrift, \"Segoe UI\", system-ui, sans-serif",
+    "headTransform": "uppercase",
+    "headSpacing": 0.1,
+    "headColor": "#ff6fb5"
+  },
+  "assets": {
+    "sol": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1600\" height=\"1000\" viewBox=\"0 0 1600 1000\"><defs><linearGradient id=\"s\" x2=\"0\" y2=\"1\"><stop stop-color=\"#ffb03c\"/><stop offset=\"1\" stop-color=\"#ff2e88\"/></linearGradient><radialGradient id=\"g\"><stop stop-color=\"#ff2e88\" stop-opacity=\".24\"/><stop offset=\"1\" stop-color=\"#ff2e88\" stop-opacity=\"0\"/></radialGradient></defs><circle cx=\"1180\" cy=\"720\" r=\"620\" fill=\"url(#g)\"/><g opacity=\".13\"><circle cx=\"1180\" cy=\"700\" r=\"300\" fill=\"url(#s)\"/><g fill=\"#170b2b\"><rect x=\"860\" y=\"700\" width=\"640\" height=\"10\"/><rect x=\"860\" y=\"752\" width=\"640\" height=\"16\"/><rect x=\"860\" y=\"808\" width=\"640\" height=\"22\"/><rect x=\"860\" y=\"868\" width=\"640\" height=\"28\"/></g></g><path d=\"M0 930H1600M0 960H1600M800 900L-200 1000M800 900L300 1000M800 900L700 1000M800 900L900 1000M800 900L1300 1000M800 900L1800 1000\" stroke=\"#ff4fb0\" stroke-opacity=\".25\" stroke-width=\"2\"/></svg>"
+  },
+  "effects": {
+    "background": "var(--asset-sol)",
+    "topbar": "linear-gradient(90deg, rgb(255 79 139 / 0.22), transparent 55%)",
+    "primary": "linear-gradient(100deg, #ffb03c, #ff5c9a)",
+    "primaryBg": "#ff8a3c",
+    "primaryText": "#200a12",
+    "buttonBg": "#2d1650",
+    "buttonBorder": "#6b3a9a",
+    "topbarBg": "#1c0e34",
+    "cardBorder": "rgb(255 111 181 / 0.22)"
+  },
+  "app": {
+    "navStyle": "underline",
+    "window": [
+      980,
+      720
+    ]
+  },
+  "home": {
+    "side": "right",
+    "sideWidth": 320,
+    "ranks": "hero",
+    "rows": "tile"
+  },
+  "tiers": {
+    "view": "groups",
+    "grade": "badge",
+    "icon": 36
+  },
+  "match": {
+    "hero": "banner",
+    "tips": "edge"
+  },
+  "draft": {
+    "steps": "bar"
+  },
+  "overlay": {
+    "style": {
+      "skin": "edge",
+      "bg": "#1c0e34",
+      "radius": 4,
+      "family": "Bahnschrift, \"Segoe UI\", system-ui, sans-serif"
+    },
+    "widgets": {
+      "cs": {
+        "variant": "bar",
+        "versus": "bars"
+      },
+      "item": {
+        "accent": "#ff6fb5"
+      },
+      "scout": {
+        "variant": "cards"
+      },
+      "inhib": {
+        "variant": "ring"
+      },
+      "lane": {
+        "variant": "pill"
+      },
+      "offer": {
+        "variant": "banner"
+      }
+    },
+    "custom": [
+      {
+        "id": "relogio",
+        "pos": [
+          0.475,
+          0.015
+        ],
+        "style": {
+          "skin": "bare"
+        },
+        "node": {
+          "type": "text",
+          "text": "{time}",
+          "size": 20,
+          "weight": 800,
+          "color": "#ffb03c"
+        }
+      }
+    ]
+  }
+}

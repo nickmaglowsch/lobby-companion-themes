@@ -1,0 +1,77 @@
+name: publish
+
+# Every merge publishes the catalog (index.json, themes and pictures) and the gallery on GitHub Pages.
+# It is what the app downloads.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    # Windows: it has the fonts of the players' machines.
+    runs-on: windows-latest
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # The dates of each theme come from the history.
+          fetch-depth: 0
+          persist-credentials: false
+      - id: app
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: echo "tag=$(gh api repos/nickmaglowsch/lobby-companion/releases/latest --jq .tag_name)" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v4
+        with:
+          repository: nickmaglowsch/lobby-companion
+          ref: ${{ steps.app.outputs.tag }}
+          path: app
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Themes
+        run: node scripts/store.mjs check
+      # Pictures already taken: the name of each one carries the content of the theme.
+      - uses: actions/cache@v4
+        with:
+          path: shots
+          key: shots-${{ hashFiles('themes/*.json') }}
+          restore-keys: shots-
+      - run: npm ci --ignore-scripts
+        working-directory: app
+      - name: Pictures
+        # Without a picture the theme is published anyway (the app draws its colors).
+        continue-on-error: true
+        run: node scripts/shots.mjs shots
+      - name: Catalog
+        run: |
+          cp -r site out
+          node scripts/store.mjs build out --shots shots
+          node scripts/copy-shots.mjs shots out
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: out
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4

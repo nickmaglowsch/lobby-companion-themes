@@ -1,0 +1,137 @@
+{
+  "format": "lobby-companion-theme/1",
+  "id": "neon",
+  "name": "Neon",
+  "author": "Lobby Companion",
+  "description": "Preto-violeta com ciano e magenta brilhando, cantos retos e grade de fundo.",
+  "colors": {
+    "bg": "#07040f",
+    "panel": "#0f0a1e",
+    "panel2": "#0a0617",
+    "line": "#2a1c4d",
+    "active": "#24124a",
+    "text": "#f2efff",
+    "muted": "#a79fce",
+    "accent": "#00f0ff",
+    "accentDim": "#4a2c8f",
+    "onAccent": "#07040f",
+    "good": "#39ff88",
+    "bad": "#ff2e7e",
+    "warn": "#ffd23f",
+    "physical": "#ff8a3d",
+    "magic": "#3db8ff",
+    "mixed": "#c45cff",
+    "trueDamage": "#ffffff",
+    "ally": "#00d5ff",
+    "enemy": "#ff4d8d",
+    "tierS": "#fff04d",
+    "tierA": "#39ff88",
+    "tierB": "#00f0ff",
+    "tierC": "#b07cff",
+    "tierD": "#ff4d8d",
+    "prismatic": "#ff5cf4",
+    "goldCard": "#ffe14d",
+    "silver": "#cfd6ff",
+    "build": "#ff9d3d",
+    "iron": "#a39db8",
+    "bronze": "#e08a4f",
+    "silverRank": "#cfd6ff",
+    "goldRank": "#ffd23f",
+    "platinum": "#2effd5",
+    "emerald": "#39ff88",
+    "diamond": "#6f9bff",
+    "master": "#d65cff",
+    "grandmaster": "#ff4d5e",
+    "challenger": "#5ce1ff"
+  },
+  "shape": {
+    "radius": 0,
+    "control": 0,
+    "icon": 2,
+    "pill": 0,
+    "gap": 1.1
+  },
+  "type": {
+    "family": "Bahnschrift, \"Segoe UI\", system-ui, sans-serif",
+    "headSpacing": 0.12,
+    "headColor": "#ff5cf4"
+  },
+  "assets": {
+    "grid": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1600\" height=\"1000\" viewBox=\"0 0 1600 1000\"><defs><pattern id=\"p\" width=\"50\" height=\"50\" patternUnits=\"userSpaceOnUse\"><path d=\"M50 0H0V50\" fill=\"none\" stroke=\"#8c5aff\" stroke-opacity=\"0.13\"/></pattern><radialGradient id=\"a\"><stop stop-color=\"#ff2ec8\" stop-opacity=\"0.3\"/><stop offset=\"1\" stop-color=\"#ff2ec8\" stop-opacity=\"0\"/></radialGradient><radialGradient id=\"b\"><stop stop-color=\"#00f0ff\" stop-opacity=\"0.24\"/><stop offset=\"1\" stop-color=\"#00f0ff\" stop-opacity=\"0\"/></radialGradient></defs><rect width=\"1600\" height=\"1000\" fill=\"#07040f\"/><circle cx=\"1500\" cy=\"60\" r=\"640\" fill=\"url(#a)\"/><circle cx=\"100\" cy=\"960\" r=\"640\" fill=\"url(#b)\"/><rect width=\"1600\" height=\"1000\" fill=\"url(#p)\"/></svg>"
+  },
+  "effects": {
+    "background": "var(--asset-grid)",
+    "topbar": "linear-gradient(90deg, rgb(0 240 255 / 0.10), transparent 40%, rgb(255 46 200 / 0.14))",
+    "shadow": "0 0 14px rgb(0 240 255 / 0.10)",
+    "dialogShadow": "0 0 40px rgb(255 46 200 / 0.35)",
+    "primary": "linear-gradient(100deg, #00f0ff, #ff5cf4)",
+    "primaryBg": "#00f0ff",
+    "primaryText": "#07040f",
+    "buttonBg": "#150c2e",
+    "buttonBorder": "#5a35b0",
+    "cardBorder": "rgb(0 240 255 / 0.28)",
+    "topbarBg": "#0a0617"
+  },
+  "app": {
+    "navStyle": "underline",
+    "window": [
+      960,
+      720
+    ]
+  },
+  "home": {
+    "side": "right",
+    "sideWidth": 320,
+    "ranks": "hero",
+    "rows": "tile",
+    "chart": "line"
+  },
+  "tiers": {
+    "view": "groups",
+    "grade": "hex",
+    "icon": 36
+  },
+  "match": {
+    "hero": "banner",
+    "chart": "line"
+  },
+  "draft": {
+    "steps": "bar"
+  },
+  "overlay": {
+    "style": {
+      "skin": "panel",
+      "bg": "#07040f",
+      "border": "#00f0ff",
+      "radius": 0,
+      "weight": 700,
+      "family": "Bahnschrift, \"Segoe UI\", system-ui, sans-serif"
+    },
+    "widgets": {
+      "cs": {
+        "variant": "ring",
+        "versus": "bars"
+      },
+      "item": {
+        "skin": "edge",
+        "accent": "#ff5cf4"
+      },
+      "scout": {
+        "variant": "cards"
+      },
+      "graph": {
+        "variant": "line",
+        "thickness": 3
+      },
+      "inhib": {
+        "variant": "ring"
+      },
+      "lane": {
+        "variant": "bar"
+      },
+      "offer": {
+        "variant": "badge"
+      }
+    }
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "format": "lobby-companion-theme/1",
+  "id": "abismo",
+  "name": "Abismo",
+  "author": "Lobby Companion",
+  "description": "Fundo do mar: azul profundo, ciano bioluminescente e ondas.",
+  "colors": {
+    "bg": "#03141f",
+    "panel": "#082433",
+    "panel2": "#051c29",
+    "line": "#12394d",
+    "active": "#0f3c52",
+    "text": "#e2f5fa",
+    "muted": "#8db6c6",
+    "accent": "#2fd4e8",
+    "accentDim": "#1d5f78",
+    "onAccent": "#02161d",
+    "good": "#8af0a0",
+    "bad": "#ff7a6b",
+    "warn": "#ffd27a",
+    "physical": "#ffa36b",
+    "magic": "#6fb4ff",
+    "mixed": "#b99cff",
+    "trueDamage": "#e2f5fa",
+    "ally": "#5cc8ff",
+    "enemy": "#ff8a7d",
+    "tierS": "#ffd27a",
+    "tierA": "#8af0a0",
+    "tierB": "#2fd4e8",
+    "tierC": "#8db6c6",
+    "tierD": "#ff8a7d",
+    "prismatic": "#c9a8ff",
+    "goldCard": "#ffd27a",
+    "silver": "#bcd3dc",
+    "build": "#ffa36b",
+    "iron": "#9aa5aa",
+    "bronze": "#cf9a78",
+    "silverRank": "#bcd3dc",
+    "goldRank": "#ffd27a",
+    "platinum": "#4fe0cc",
+    "emerald": "#8af0a0",
+    "diamond": "#8fb4ff",
+    "master": "#c9a8ff",
+    "grandmaster": "#ff7a6b",
+    "challenger": "#8fe8ff"
+  },
+  "shape": {
+    "radius": 14,
+    "control": 10,
+    "icon": 50,
+    "pill": 18,
+    "iconBorder": 2,
+    "gap": 1.1
+  },
+  "type": {
+    "headTransform": "none",
+    "headSpacing": 0.01,
+    "headScale": 1.1,
+    "headWeight": 600
+  },
+  "assets": {
+    "ondas": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1600\" height=\"1000\" viewBox=\"0 0 1600 1000\"><defs><radialGradient id=\"l\"><stop stop-color=\"#2fd4e8\" stop-opacity=\".2\"/><stop offset=\"1\" stop-color=\"#2fd4e8\" stop-opacity=\"0\"/></radialGradient></defs><circle cx=\"1200\" cy=\"0\" r=\"700\" fill=\"url(#l)\"/><path d=\"M0 760C260 680 420 840 720 770S1240 690 1600 780V1000H0z\" fill=\"#0a3145\" opacity=\".5\"/><path d=\"M0 850C300 780 520 930 840 860S1330 800 1600 870V1000H0z\" fill=\"#0d3d55\" opacity=\".5\"/><g fill=\"#2fd4e8\" opacity=\".25\"><circle cx=\"220\" cy=\"640\" r=\"6\"/><circle cx=\"260\" cy=\"560\" r=\"4\"/><circle cx=\"240\" cy=\"480\" r=\"3\"/><circle cx=\"1380\" cy=\"600\" r=\"7\"/><circle cx=\"1410\" cy=\"520\" r=\"4\"/><circle cx=\"1395\" cy=\"440\" r=\"3\"/><circle cx=\"900\" cy=\"700\" r=\"4\"/></g></svg>"
+  },
+  "effects": {
+    "background": "var(--asset-ondas)",
+    "primary": "linear-gradient(120deg, #2fd4e8, #4fe0b0)",
+    "primaryBg": "#2fd4e8",
+    "primaryText": "#02161d",
+    "buttonBg": "#0c2f42",
+    "buttonBorder": "#1d5f78",
+    "topbarBg": "#051c29"
+  },
+  "app": {
+    "nav": "side",
+    "navStyle": "pill",
+    "navIcons": "both",
+    "railWidth": 148,
+    "window": [
+      980,
+      720
+    ]
+  },
+  "home": {
+    "sideWidth": 310,
+    "ranks": "stack",
+    "rows": "tile"
+  },
+  "tiers": {
+    "view": "groups",
+    "grade": "shield",
+    "icon": 36
+  },
+  "match": {
+    "hero": "card",
+    "tabStyle": "pill",
+    "tips": "card"
+  },
+  "draft": {
+    "steps": "dots"
+  },
+  "overlay": {
+    "style": {
+      "skin": "glass",
+      "bg": "#051c29",
+      "radius": 14
+    },
+    "widgets": {
+      "cs": {
+        "variant": "ring",
+        "versus": "chips"
+      },
+      "scout": {
+        "variant": "cards"
+      },
+      "inhib": {
+        "variant": "ring"
+      },
+      "lane": {
+        "variant": "pill"
+      }
+    }
+  }
+}

@@ -1,0 +1,104 @@
+name: check
+
+# Checks the themes of a pull request and pictures every screen of each one for the review.
+# `pull_request` (never `pull_request_target`): read-only token and no secrets. The scripts come from the
+# base branch; what the pull request brings is only read as data.
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: check-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    outputs:
+      ids: ${{ steps.ids.outputs.ids }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          path: base
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          path: pr
+          fetch-depth: 0
+          persist-credentials: false
+      - id: app
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: echo "tag=$(gh api repos/nickmaglowsch/lobby-companion/releases/latest --jq .tag_name)" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v4
+        with:
+          repository: nickmaglowsch/lobby-companion
+          ref: ${{ steps.app.outputs.tag }}
+          path: app
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - id: ids
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+          MAINTAINER: ${{ github.event.pull_request.author_association == 'OWNER' || github.event.pull_request.author_association == 'MEMBER' || github.event.pull_request.author_association == 'COLLABORATOR' }}
+        run: |
+          # What the pull request changes since it left the base branch.
+          git -C pr merge-base "$BASE" HEAD > merge-base.txt
+          node base/scripts/pr.mjs pr "$(cat merge-base.txt)" > ids.txt
+          echo "ids=$(tr '\n' ' ' < ids.txt)" >> "$GITHUB_OUTPUT"
+      - name: Themes
+        env:
+          APP: app
+          IDS: ${{ steps.ids.outputs.ids }}
+        run: |
+          set -o pipefail
+          node base/scripts/store.mjs check --dir pr/themes $IDS | tee report.txt
+          { echo '```'; cat report.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+
+  pictures:
+    needs: check
+    if: needs.check.outputs.ids != ''
+    # Windows: it has the fonts of the players' machines.
+    runs-on: windows-latest
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          path: base
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          path: pr
+          persist-credentials: false
+      - id: app
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: echo "tag=$(gh api repos/nickmaglowsch/lobby-companion/releases/latest --jq .tag_name)" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v4
+        with:
+          repository: nickmaglowsch/lobby-companion
+          ref: ${{ steps.app.outputs.tag }}
+          path: app
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm ci --ignore-scripts
+        working-directory: app
+      - env:
+          APP: app
+          IDS: ${{ needs.check.outputs.ids }}
+        run: node base/scripts/shots.mjs shots --dir pr/themes --review $IDS
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pictures
+          path: shots
+          if-no-files-found: ignore

@@ -1,0 +1,125 @@
+{
+  "format": "lobby-companion-theme/1",
+  "id": "magma",
+  "name": "Magma",
+  "author": "Lobby Companion",
+  "description": "Rocha preta com brasa laranja e vermelha, cortes retos e barra lateral.",
+  "colors": {
+    "bg": "#110b09",
+    "panel": "#1c1310",
+    "panel2": "#160e0c",
+    "line": "#38241d",
+    "active": "#42251a",
+    "text": "#fbeee6",
+    "muted": "#bfa294",
+    "accent": "#ff7a2f",
+    "accentDim": "#6e3a22",
+    "onAccent": "#1c0a02",
+    "good": "#7fe0a8",
+    "bad": "#ff4040",
+    "warn": "#ffc14d",
+    "physical": "#ff9a4d",
+    "magic": "#6cb0f5",
+    "mixed": "#cf8fe8",
+    "trueDamage": "#fbeee6",
+    "ally": "#6cc4f5",
+    "enemy": "#ff6a5c",
+    "tierS": "#ffd54d",
+    "tierA": "#ff9a3c",
+    "tierB": "#ff6a4d",
+    "tierC": "#c99a88",
+    "tierD": "#8f7f78",
+    "prismatic": "#e09cff",
+    "goldCard": "#ffd54d",
+    "silver": "#cfc4be",
+    "build": "#ff9a4d",
+    "iron": "#a5988f",
+    "bronze": "#c98555",
+    "silverRank": "#cfc4be",
+    "goldRank": "#ffd54d",
+    "platinum": "#5ccfb8",
+    "emerald": "#7fe0a8",
+    "diamond": "#8fa8ff",
+    "master": "#d58bff",
+    "grandmaster": "#ff5040",
+    "challenger": "#8fdcff"
+  },
+  "shape": {
+    "radius": 3,
+    "control": 2,
+    "icon": 2,
+    "pill": 2,
+    "iconBorder": 2
+  },
+  "type": {
+    "headTransform": "uppercase",
+    "headSpacing": 0.08,
+    "headWeight": 800
+  },
+  "assets": {
+    "brasa": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1600\" height=\"1000\" viewBox=\"0 0 1600 1000\"><defs><radialGradient id=\"a\"><stop stop-color=\"#ff5a1f\" stop-opacity=\".34\"/><stop offset=\"1\" stop-color=\"#ff5a1f\" stop-opacity=\"0\"/></radialGradient><radialGradient id=\"b\"><stop stop-color=\"#ffb03c\" stop-opacity=\".14\"/><stop offset=\"1\" stop-color=\"#ffb03c\" stop-opacity=\"0\"/></radialGradient></defs><ellipse cx=\"800\" cy=\"1060\" rx=\"1200\" ry=\"420\" fill=\"url(#a)\"/><circle cx=\"1500\" cy=\"0\" r=\"420\" fill=\"url(#b)\"/><path d=\"M0 930l120-40 60 30 140-70 90 60 170-30 60 50 180-60 110 40 150-50 80 50 190-40 90 40 160-30V1000H0z\" fill=\"#0a0605\" opacity=\".75\"/><path d=\"M180 1000l40-50 -10-30M620 1000l-30-40 50-40M1080 1000l20-60-40-20M1400 1000l-20-40 40-30\" fill=\"none\" stroke=\"#ff7a2f\" stroke-opacity=\".5\" stroke-width=\"3\"/></svg>"
+  },
+  "effects": {
+    "background": "var(--asset-brasa)",
+    "primary": "linear-gradient(100deg, #ffa02f, #ff5a3c)",
+    "primaryBg": "#ff7a2f",
+    "primaryText": "#1c0a02",
+    "buttonBg": "#241814",
+    "buttonBorder": "#5c3424",
+    "topbarBg": "#160e0c"
+  },
+  "app": {
+    "nav": "side",
+    "navStyle": "block",
+    "navIcons": "both",
+    "railWidth": 152,
+    "window": [
+      980,
+      720
+    ]
+  },
+  "home": {
+    "sideWidth": 310,
+    "ranks": "hero",
+    "rows": "row"
+  },
+  "tiers": {
+    "view": "cards",
+    "grade": "hex",
+    "icon": 36
+  },
+  "match": {
+    "hero": "banner",
+    "tabStyle": "block",
+    "tips": "edge"
+  },
+  "draft": {
+    "steps": "bar"
+  },
+  "overlay": {
+    "style": {
+      "skin": "edge",
+      "bg": "#160e0c",
+      "radius": 2,
+      "weight": 700
+    },
+    "widgets": {
+      "cs": {
+        "variant": "bar",
+        "versus": "bars"
+      },
+      "scout": {
+        "variant": "table"
+      },
+      "graph": {
+        "thickness": 3
+      },
+      "lane": {
+        "variant": "bar"
+      },
+      "offer": {
+        "variant": "banner"
+      }
+    }
+  }
+}

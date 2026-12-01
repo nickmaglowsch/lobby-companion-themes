@@ -1,0 +1,117 @@
+{
+  "format": "lobby-companion-theme/1",
+  "id": "noite-dracula",
+  "name": "Drácula",
+  "author": "Lobby Companion",
+  "description": "Roxo, rosa e ciano sobre cinza-azulado, com menu lateral e cartões.",
+  "colors": {
+    "bg": "#282a36",
+    "panel": "#21222c",
+    "panel2": "#1c1d26",
+    "line": "#3a3c4e",
+    "active": "#44475a",
+    "text": "#f8f8f2",
+    "muted": "#a9b2d6",
+    "accent": "#bd93f9",
+    "accentDim": "#6272a4",
+    "onAccent": "#1c1d26",
+    "good": "#50fa7b",
+    "bad": "#ff5555",
+    "warn": "#ffb86c",
+    "physical": "#ffb86c",
+    "magic": "#8be9fd",
+    "mixed": "#ff79c6",
+    "trueDamage": "#f8f8f2",
+    "ally": "#8be9fd",
+    "enemy": "#ff6e6e",
+    "tierS": "#ff79c6",
+    "tierA": "#bd93f9",
+    "tierB": "#8be9fd",
+    "tierC": "#50fa7b",
+    "tierD": "#a9b2d6",
+    "prismatic": "#ff79c6",
+    "goldCard": "#f1fa8c",
+    "silver": "#c9cfe8",
+    "build": "#ffb86c",
+    "iron": "#a9a6b4",
+    "bronze": "#d19a6e",
+    "silverRank": "#c9cfe8",
+    "goldRank": "#f1d36b",
+    "platinum": "#6fdcc8",
+    "emerald": "#50fa7b",
+    "diamond": "#8fa8ff",
+    "master": "#d58bff",
+    "grandmaster": "#ff6e6e",
+    "challenger": "#8be9fd"
+  },
+  "shape": {
+    "radius": 8,
+    "control": 6,
+    "icon": 6,
+    "pill": 6
+  },
+  "type": {
+    "headTransform": "none",
+    "headSpacing": 0,
+    "headScale": 1.08,
+    "headColor": "#ff79c6"
+  },
+  "effects": {
+    "background": "radial-gradient(700px 380px at 100% 0%, rgb(255 121 198 / 0.08), transparent 70%)",
+    "primary": "linear-gradient(120deg, #bd93f9, #ff79c6)",
+    "primaryBg": "#bd93f9",
+    "primaryText": "#1c1d26",
+    "buttonBg": "#343746",
+    "buttonBorder": "#4d5066",
+    "topbarBg": "#21222c"
+  },
+  "app": {
+    "nav": "side",
+    "navStyle": "block",
+    "navIcons": "both",
+    "railWidth": 164,
+    "window": [
+      980,
+      720
+    ]
+  },
+  "home": {
+    "sideWidth": 300,
+    "ranks": "stack"
+  },
+  "tiers": {
+    "view": "cards",
+    "grade": "badge",
+    "icon": 34
+  },
+  "match": {
+    "hero": "card",
+    "tabStyle": "block"
+  },
+  "draft": {
+    "steps": "bar"
+  },
+  "overlay": {
+    "style": {
+      "skin": "edge",
+      "bg": "#21222c",
+      "border": "#6272a4",
+      "radius": 6
+    },
+    "widgets": {
+      "cs": {
+        "variant": "stack",
+        "versus": "bars"
+      },
+      "item": {
+        "accent": "#ff79c6"
+      },
+      "inhib": {
+        "variant": "pill"
+      },
+      "lane": {
+        "variant": "pill"
+      }
+    }
+  }
+}

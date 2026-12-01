@@ -1,0 +1,131 @@
+{
+  "format": "lobby-companion-theme/1",
+  "id": "aurora",
+  "name": "Aurora",
+  "author": "Lobby Companion",
+  "description": "Céu polar: vidro translúcido sobre luzes verdes e roxas.",
+  "colors": {
+    "bg": "#070d1f",
+    "panel": "#111b33",
+    "panel2": "#0d152b",
+    "line": "#24345a",
+    "active": "#203560",
+    "text": "#eef4ff",
+    "muted": "#a3b4d6",
+    "accent": "#b59cff",
+    "accentDim": "#46579a",
+    "onAccent": "#140b30",
+    "good": "#5cf2b0",
+    "bad": "#ff6f91",
+    "warn": "#ffd479",
+    "physical": "#ffa36b",
+    "magic": "#6cbcff",
+    "mixed": "#c99cff",
+    "trueDamage": "#eef4ff",
+    "ally": "#6cd0ff",
+    "enemy": "#ff86a3",
+    "tierS": "#ffe07a",
+    "tierA": "#5cf2b0",
+    "tierB": "#6cd0ff",
+    "tierC": "#b59cff",
+    "tierD": "#ff86a3",
+    "prismatic": "#e09cff",
+    "goldCard": "#ffe07a",
+    "silver": "#c8d4ec",
+    "build": "#ffa36b",
+    "iron": "#a5a9b8",
+    "bronze": "#d09a78",
+    "silverRank": "#c8d4ec",
+    "goldRank": "#ffe07a",
+    "platinum": "#4fe6cc",
+    "emerald": "#5cf2b0",
+    "diamond": "#8fb0ff",
+    "master": "#cf9cff",
+    "grandmaster": "#ff7a86",
+    "challenger": "#8fe8ff"
+  },
+  "shape": {
+    "radius": 14,
+    "control": 10,
+    "icon": 10,
+    "pill": 18,
+    "gap": 1.15
+  },
+  "type": {
+    "headTransform": "none",
+    "headSpacing": 0.01,
+    "headScale": 1.12,
+    "headWeight": 600,
+    "headColor": "#eef4ff"
+  },
+  "assets": {
+    "ceu": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1600\" height=\"1000\" viewBox=\"0 0 1600 1000\"><defs><radialGradient id=\"a\"><stop stop-color=\"#38f2a5\" stop-opacity=\".34\"/><stop offset=\"1\" stop-color=\"#38f2a5\" stop-opacity=\"0\"/></radialGradient><radialGradient id=\"b\"><stop stop-color=\"#8a5cff\" stop-opacity=\".4\"/><stop offset=\"1\" stop-color=\"#8a5cff\" stop-opacity=\"0\"/></radialGradient><radialGradient id=\"c\"><stop stop-color=\"#2fb0ff\" stop-opacity=\".24\"/><stop offset=\"1\" stop-color=\"#2fb0ff\" stop-opacity=\"0\"/></radialGradient></defs><rect width=\"1600\" height=\"1000\" fill=\"#070d1f\"/><ellipse cx=\"500\" cy=\"140\" rx=\"900\" ry=\"260\" fill=\"url(#a)\" transform=\"rotate(-12 500 140)\"/><ellipse cx=\"1250\" cy=\"240\" rx=\"800\" ry=\"300\" fill=\"url(#b)\" transform=\"rotate(14 1250 240)\"/><ellipse cx=\"900\" cy=\"980\" rx=\"1000\" ry=\"260\" fill=\"url(#c)\"/><g fill=\"#eef4ff\" opacity=\".5\"><circle cx=\"140\" cy=\"420\" r=\"1.6\"/><circle cx=\"330\" cy=\"640\" r=\"1.4\"/><circle cx=\"560\" cy=\"500\" r=\"1.8\"/><circle cx=\"760\" cy=\"720\" r=\"1.4\"/><circle cx=\"980\" cy=\"560\" r=\"1.8\"/><circle cx=\"1180\" cy=\"680\" r=\"1.4\"/><circle cx=\"1360\" cy=\"520\" r=\"1.6\"/><circle cx=\"1520\" cy=\"740\" r=\"1.8\"/><circle cx=\"220\" cy=\"860\" r=\"1.4\"/><circle cx=\"1440\" cy=\"900\" r=\"1.4\"/></g></svg>"
+  },
+  "effects": {
+    "background": "var(--asset-ceu)",
+    "panel": "linear-gradient(150deg, rgb(255 255 255 / 0.06), transparent 60%)",
+    "shadow": "0 8px 28px rgb(0 0 0 / 0.28)",
+    "primary": "linear-gradient(110deg, #6ff0c0, #b59cff)",
+    "primaryBg": "#b59cff",
+    "primaryText": "#140b30",
+    "buttonBg": "rgb(40 60 110 / 0.5)",
+    "buttonBorder": "rgb(181 156 255 / 0.35)",
+    "cardBorder": "rgb(255 255 255 / 0.1)",
+    "topbarBg": "rgb(9 15 34 / 0.72)"
+  },
+  "app": {
+    "navStyle": "pill",
+    "navIcons": "both",
+    "window": [
+      980,
+      720
+    ]
+  },
+  "home": {
+    "sideWidth": 320,
+    "ranks": "hero",
+    "rows": "tile"
+  },
+  "tiers": {
+    "view": "groups",
+    "grade": "hex",
+    "icon": 36
+  },
+  "match": {
+    "hero": "banner",
+    "tabStyle": "pill",
+    "tips": "card"
+  },
+  "draft": {
+    "steps": "pill"
+  },
+  "overlay": {
+    "style": {
+      "skin": "glass",
+      "bg": "#0d152b",
+      "border": "#b59cff",
+      "radius": 12
+    },
+    "widgets": {
+      "cs": {
+        "variant": "ring",
+        "versus": "bars"
+      },
+      "item": {
+        "accent": "#6ff0c0"
+      },
+      "scout": {
+        "variant": "cards"
+      },
+      "inhib": {
+        "variant": "ring"
+      },
+      "lane": {
+        "variant": "pill"
+      },
+      "offer": {
+        "variant": "banner"
+      }
+    }
+  }
+}

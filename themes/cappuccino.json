@@ -1,0 +1,126 @@
+{
+  "format": "lobby-companion-theme/1",
+  "id": "cappuccino",
+  "name": "Cappuccino",
+  "author": "Lobby Companion",
+  "description": "Café com leite: marrons quentes, creme e tons pastel, tudo macio.",
+  "colors": {
+    "bg": "#201917",
+    "panel": "#2b2220",
+    "panel2": "#251d1b",
+    "line": "#403330",
+    "active": "#4a3a35",
+    "text": "#f5e9df",
+    "muted": "#c0a99b",
+    "accent": "#e6b98a",
+    "accentDim": "#6e5548",
+    "onAccent": "#2a1a10",
+    "good": "#a3d9a5",
+    "bad": "#f08a8a",
+    "warn": "#f0c674",
+    "physical": "#f0a67a",
+    "magic": "#92bdf0",
+    "mixed": "#caa6e8",
+    "trueDamage": "#f5e9df",
+    "ally": "#92cbe8",
+    "enemy": "#f29a96",
+    "tierS": "#f0c674",
+    "tierA": "#a3d9a5",
+    "tierB": "#92cbe8",
+    "tierC": "#c0a99b",
+    "tierD": "#f08a8a",
+    "prismatic": "#d4b0f0",
+    "goldCard": "#f0c674",
+    "silver": "#d2cac4",
+    "build": "#f0a67a",
+    "iron": "#ada198",
+    "bronze": "#d09a76",
+    "silverRank": "#d2cac4",
+    "goldRank": "#f0c674",
+    "platinum": "#8fd6c4",
+    "emerald": "#a3d9a5",
+    "diamond": "#a3b8f5",
+    "master": "#d4b0f0",
+    "grandmaster": "#f29080",
+    "challenger": "#a8e0f0"
+  },
+  "shape": {
+    "radius": 16,
+    "control": 12,
+    "icon": 12,
+    "pill": 18,
+    "border": 0,
+    "iconBorder": 0,
+    "gap": 1.2
+  },
+  "type": {
+    "headFamily": "Georgia, serif",
+    "headTransform": "none",
+    "headSpacing": 0,
+    "headScale": 1.15,
+    "headWeight": 600
+  },
+  "effects": {
+    "background": "radial-gradient(800px 480px at 90% 0%, rgb(230 185 138 / 0.12), transparent 70%)",
+    "shadow": "0 2px 12px rgb(0 0 0 / 0.25)",
+    "primaryBg": "#e6b98a",
+    "primaryText": "#2a1a10",
+    "buttonBg": "#392c28",
+    "buttonBorder": "#51403a",
+    "topbarBg": "#251d1b"
+  },
+  "app": {
+    "nav": "side",
+    "navStyle": "block",
+    "navIcons": "both",
+    "railWidth": 152,
+    "window": [
+      1000,
+      740
+    ]
+  },
+  "home": {
+    "side": "right",
+    "sideWidth": 310,
+    "ranks": "stack"
+  },
+  "tiers": {
+    "view": "rows",
+    "grade": "badge",
+    "icon": 32
+  },
+  "match": {
+    "hero": "card",
+    "tabStyle": "pill",
+    "tips": "card",
+    "mirror": true
+  },
+  "draft": {
+    "steps": "dots"
+  },
+  "overlay": {
+    "style": {
+      "skin": "flat",
+      "bg": "#251d1b",
+      "radius": 14
+    },
+    "widgets": {
+      "cs": {
+        "variant": "stack",
+        "versus": "chips"
+      },
+      "item": {
+        "variant": "stack"
+      },
+      "scout": {
+        "variant": "compact"
+      },
+      "inhib": {
+        "variant": "pill"
+      },
+      "lane": {
+        "variant": "pill"
+      }
+    }
+  }
+}

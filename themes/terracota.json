@@ -1,0 +1,139 @@
+{
+  "format": "lobby-companion-theme/1",
+  "id": "terracota",
+  "name": "Terracota",
+  "author": "Lobby Companion",
+  "description": "Claro, papel creme e terracota, com títulos serifados e bastante respiro. Inspirado no visual do Claude; sem afiliação.",
+  "colors": {
+    "bg": "#faf9f5",
+    "panel": "#ffffff",
+    "panel2": "#f3f1e9",
+    "line": "#e5e1d5",
+    "active": "#ece8dc",
+    "text": "#1f1e1b",
+    "muted": "#66635a",
+    "accent": "#b5532f",
+    "accentDim": "#cfc8b6",
+    "onAccent": "#ffffff",
+    "good": "#2c7a4b",
+    "bad": "#b3261e",
+    "warn": "#8a5a00",
+    "physical": "#a8511a",
+    "magic": "#2f68a8",
+    "mixed": "#7a4fa3",
+    "trueDamage": "#55524a",
+    "ally": "#2f68a8",
+    "enemy": "#b3261e",
+    "tierS": "#8f5f00",
+    "tierA": "#2c7a4b",
+    "tierB": "#2f68a8",
+    "tierC": "#66635a",
+    "tierD": "#b3261e",
+    "prismatic": "#7a3fb0",
+    "goldCard": "#8f6400",
+    "silver": "#626d75",
+    "build": "#a8511a",
+    "iron": "#6b665c",
+    "bronze": "#8f5a34",
+    "silverRank": "#626d75",
+    "goldRank": "#8f6400",
+    "platinum": "#1d7a6c",
+    "emerald": "#2c7a4b",
+    "diamond": "#3d5fb8",
+    "master": "#8436b5",
+    "grandmaster": "#b3261e",
+    "challenger": "#1673a0"
+  },
+  "shape": {
+    "radius": 12,
+    "control": 8,
+    "icon": 8,
+    "pill": 16,
+    "gap": 1.15
+  },
+  "type": {
+    "headFamily": "Georgia, \"Times New Roman\", serif",
+    "headTransform": "none",
+    "headSpacing": -0.005,
+    "headScale": 1.2,
+    "headWeight": 500,
+    "headColor": "#1f1e1b"
+  },
+  "effects": {
+    "shadow": "0 1px 3px rgb(60 50 30 / 0.07)",
+    "dialogShadow": "0 18px 50px rgb(60 50 30 / 0.22)",
+    "primaryBg": "#b5532f",
+    "primaryText": "#ffffff",
+    "buttonBg": "#ffffff",
+    "buttonBorder": "#d8d2c3",
+    "topbarBg": "#f3f1e9"
+  },
+  "app": {
+    "scheme": "light",
+    "nav": "side",
+    "navStyle": "block",
+    "navIcons": "both",
+    "railWidth": 168,
+    "window": [
+      1000,
+      740
+    ]
+  },
+  "home": {
+    "sideWidth": 310,
+    "ranks": "stack",
+    "chart": "line"
+  },
+  "tiers": {
+    "view": "rows",
+    "grade": "badge",
+    "icon": 30,
+    "columns": [
+      "rank",
+      "name",
+      "wr",
+      "delta",
+      "pr",
+      "br",
+      "games"
+    ]
+  },
+  "match": {
+    "hero": "card",
+    "tabStyle": "pill",
+    "tips": "card",
+    "chart": "line"
+  },
+  "overlay": {
+    "style": {
+      "skin": "flat",
+      "bg": "#262624",
+      "border": "#4a4841",
+      "text": "#faf9f5",
+      "muted": "#c2bfb3",
+      "accent": "#e58a68",
+      "good": "#7fd19b",
+      "bad": "#ff8f85",
+      "ally": "#8fc1f5",
+      "enemy": "#ff8f85",
+      "gold": "#f0c674",
+      "radius": 10
+    },
+    "widgets": {
+      "cs": {
+        "variant": "stack",
+        "versus": "chips"
+      },
+      "scout": {
+        "variant": "compact"
+      },
+      "inhib": {
+        "variant": "pill"
+      },
+      "lane": {
+        "variant": "pill"
+      }
+    }
+  },
+  "overlayCss": "[data-ui=\"o-scout\"], [data-ui=\"o-cards\"], [data-ui=\"o-offer\"], [data-ui=\"o-cs\"] { --rank-iron: #b8b0a8; --rank-bronze: #d8a07a; --rank-silver: #c8d2d8; --rank-gold: #f0c674; --rank-platinum: #5fd0bc; --rank-emerald: #6fdc9c; --rank-diamond: #a0b8ff; --rank-master: #d9a0ff; --rank-grandmaster: #ff8a7d; --rank-challenger: #8fe0ff; --prismatic: #d0a8ff; --card-gold: #f0c674; --card-silver: #c8d2d8; --build: #ffb07a; --good: #86d6a8; --bad: #ff8a7d; }"
+}

@@ -1,0 +1,121 @@
+{
+  "format": "lobby-companion-theme/1",
+  "id": "retro-ambar",
+  "name": "Retrô Âmbar",
+  "author": "Lobby Companion",
+  "description": "Marrom quente, creme e laranja de terminal antigo, com letras monoespaçadas.",
+  "colors": {
+    "bg": "#282420",
+    "panel": "#32302b",
+    "panel2": "#24201c",
+    "line": "#48423b",
+    "active": "#4d453d",
+    "text": "#f2e5c4",
+    "muted": "#b9aa92",
+    "accent": "#fe9a35",
+    "accentDim": "#6b5e4e",
+    "onAccent": "#241a0c",
+    "good": "#b8bb26",
+    "bad": "#fb5c45",
+    "warn": "#fabd2f",
+    "physical": "#fe9a35",
+    "magic": "#8fb8b0",
+    "mixed": "#d89ab0",
+    "trueDamage": "#f2e5c4",
+    "ally": "#8ec0b4",
+    "enemy": "#fb7060",
+    "tierS": "#fabd2f",
+    "tierA": "#b8bb26",
+    "tierB": "#8ec0a0",
+    "tierC": "#b9aa92",
+    "tierD": "#fb7060",
+    "prismatic": "#e0a0bc",
+    "goldCard": "#fabd2f",
+    "silver": "#d5c9b0",
+    "build": "#fe9a35",
+    "iron": "#a89f92",
+    "bronze": "#d08a55",
+    "silverRank": "#d5c9b0",
+    "goldRank": "#fabd2f",
+    "platinum": "#8ec0a0",
+    "emerald": "#b8bb26",
+    "diamond": "#92b4d8",
+    "master": "#e0a0bc",
+    "grandmaster": "#fb5c45",
+    "challenger": "#a0d4c8"
+  },
+  "shape": {
+    "radius": 2,
+    "control": 2,
+    "icon": 2,
+    "pill": 2,
+    "border": 2,
+    "gap": 0.95
+  },
+  "type": {
+    "family": "\"Cascadia Mono\", Consolas, monospace",
+    "headTransform": "lowercase",
+    "headSpacing": 0,
+    "headColor": "#fabd2f",
+    "scale": 0.95
+  },
+  "effects": {
+    "primaryBg": "#fe9a35",
+    "primaryText": "#241a0c",
+    "buttonBg": "#3c3731",
+    "buttonBorder": "#665c50",
+    "topbarBg": "#24201c"
+  },
+  "app": {
+    "navStyle": "block",
+    "window": [
+      980,
+      720
+    ]
+  },
+  "home": {
+    "sideWidth": 300,
+    "ranks": "columns",
+    "rows": "compact",
+    "chart": "line"
+  },
+  "tiers": {
+    "view": "table",
+    "grade": "badge",
+    "icon": 24
+  },
+  "match": {
+    "hero": "bar",
+    "tabStyle": "block",
+    "tips": "plain",
+    "chart": "line"
+  },
+  "draft": {
+    "steps": "bar"
+  },
+  "overlay": {
+    "style": {
+      "skin": "panel",
+      "bg": "#24201c",
+      "border": "#fe9a35",
+      "radius": 2,
+      "borderWidth": 2,
+      "family": "\"Cascadia Mono\", Consolas, monospace"
+    },
+    "widgets": {
+      "cs": {
+        "variant": "bar",
+        "versus": "table"
+      },
+      "scout": {
+        "variant": "compact"
+      },
+      "graph": {
+        "variant": "bars"
+      },
+      "lane": {
+        "variant": "bar"
+      }
+    }
+  }
+}
