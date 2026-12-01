@@ -90,6 +90,7 @@
     "icon": 36
   },
   "match": {
+    "cards": "bar",
     "hero": "banner",
     "tips": "edge"
   },
