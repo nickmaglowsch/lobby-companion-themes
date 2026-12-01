@@ -1,0 +1,125 @@
+{
+  "format": "lobby-companion-theme/1",
+  "id": "repositorio",
+  "name": "Repositório",
+  "author": "Lobby Companion",
+  "description": "Branco limpo com azul e verde, bordas finas e overlay escuro. Paleta inspirada no GitHub Light, sem afiliação.",
+  "colors": {
+    "bg": "#f6f8fa",
+    "panel": "#ffffff",
+    "panel2": "#eef1f4",
+    "line": "#d1d9e0",
+    "active": "#e2e8ef",
+    "text": "#1f2328",
+    "muted": "#59636e",
+    "accent": "#0969da",
+    "accentDim": "#8bb8ec",
+    "onAccent": "#ffffff",
+    "good": "#197c36",
+    "bad": "#cf222e",
+    "warn": "#946300",
+    "physical": "#b84a00",
+    "magic": "#0969da",
+    "mixed": "#7f4edb",
+    "trueDamage": "#1f2328",
+    "ally": "#1a777e",
+    "enemy": "#cf222e",
+    "tierS": "#946300",
+    "tierA": "#197c36",
+    "tierB": "#0969da",
+    "tierC": "#7f4edb",
+    "tierD": "#cf222e",
+    "prismatic": "#7f4edb",
+    "goldCard": "#946300",
+    "silver": "#6c7074",
+    "build": "#b84a00",
+    "iron": "#7c7874",
+    "bronze": "#9d6e4a",
+    "silverRank": "#727a7e",
+    "goldRank": "#946300",
+    "platinum": "#1a777e",
+    "emerald": "#197c36",
+    "diamond": "#0969da",
+    "master": "#7f4edb",
+    "grandmaster": "#cf222e",
+    "challenger": "#4a7d8e"
+  },
+  "shape": {
+    "radius": 4,
+    "control": 3,
+    "icon": 4,
+    "pill": 4
+  },
+  "type": {
+    "headTransform": "none",
+    "headSpacing": 0,
+    "headWeight": 600,
+    "headColor": "#1f2328"
+  },
+  "app": {
+    "nav": "side",
+    "navStyle": "block",
+    "navIcons": "both",
+    "railWidth": 152,
+    "window": [
+      980,
+      720
+    ],
+    "scheme": "light"
+  },
+  "home": {
+    "sideWidth": 300,
+    "ranks": "stack"
+  },
+  "tiers": {
+    "view": "table",
+    "grade": "badge",
+    "icon": 24
+  },
+  "match": {
+    "hero": "bar",
+    "tabStyle": "block",
+    "tips": "edge",
+    "chart": "line"
+  },
+  "draft": {
+    "steps": "bar"
+  },
+  "effects": {
+    "primaryBg": "#0969da",
+    "primaryText": "#ffffff",
+    "buttonBg": "#ffffff",
+    "buttonBorder": "#b9ccdf",
+    "topbarBg": "#eef1f4",
+    "dialogShadow": "0 18px 50px rgb(20 30 50 / 0.25)"
+  },
+  "overlay": {
+    "style": {
+      "skin": "edge",
+      "radius": 3,
+      "bg": "#0d1117",
+      "border": "#448de3",
+      "text": "#f5f7fa",
+      "muted": "#a0a8b4",
+      "accent": "#448de3",
+      "good": "#4c9b63",
+      "bad": "#de6971",
+      "ally": "#4d999e",
+      "enemy": "#de6971",
+      "gold": "#ae8533"
+    },
+    "widgets": {
+      "cs": {
+        "variant": "stack",
+        "versus": "bars"
+      },
+      "inhib": {
+        "variant": "box"
+      },
+      "lane": {
+        "variant": "bar"
+      }
+    }
+  },
+  "overlayCss": "[data-ui=\"o-scout\"], [data-ui=\"o-cards\"], [data-ui=\"o-offer\"], [data-ui=\"o-cs\"] { --rank-iron: #b0a8a0; --rank-bronze: #d09a70; --rank-silver: #c8d2d8; --rank-gold: #ae8533; --rank-platinum: #4d999e; --rank-emerald: #4c9b63; --rank-diamond: #448de3; --rank-master: #9e77e6; --rank-grandmaster: #de6971; --rank-challenger: #8fe0ff; --prismatic: #9e77e6; --card-gold: #ae8533; --card-silver: #c8d2d8; --build: #cc773d; --good: #4c9b63; --bad: #de6971; }"
+}
