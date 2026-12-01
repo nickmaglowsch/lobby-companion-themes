@@ -92,6 +92,7 @@
     "icon": 36
   },
   "match": {
+    "cards": "number",
     "hero": "banner",
     "tabStyle": "pill",
     "tips": "card"
