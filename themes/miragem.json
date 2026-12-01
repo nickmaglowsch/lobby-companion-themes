@@ -1,0 +1,122 @@
+{
+  "format": "lobby-companion-theme/1",
+  "id": "miragem",
+  "name": "Miragem",
+  "author": "Lobby Companion",
+  "description": "Cinza-azulado com areia e laranja, e dunas no rodapé. Paleta inspirada no Ayu Mirage, sem afiliação.",
+  "colors": {
+    "bg": "#1f2430",
+    "panel": "#272d3a",
+    "panel2": "#1a1f29",
+    "line": "#3a4252",
+    "active": "#343c4c",
+    "text": "#e2e0da",
+    "muted": "#a0aab8",
+    "accent": "#ffcc66",
+    "accentDim": "#847048",
+    "onAccent": "#08090c",
+    "good": "#95e67a",
+    "bad": "#f28779",
+    "warn": "#ffd580",
+    "physical": "#ffa759",
+    "magic": "#73d0ff",
+    "mixed": "#d4bfff",
+    "trueDamage": "#e2e0da",
+    "ally": "#95e6cb",
+    "enemy": "#f28779",
+    "tierS": "#ffd580",
+    "tierA": "#95e67a",
+    "tierB": "#73d0ff",
+    "tierC": "#d4bfff",
+    "tierD": "#f28779",
+    "prismatic": "#d4bfff",
+    "goldCard": "#ffd580",
+    "silver": "#c0c8d0",
+    "build": "#ffa759",
+    "iron": "#a39e98",
+    "bronze": "#c48a5c",
+    "silverRank": "#b8c4cc",
+    "goldRank": "#ffd580",
+    "platinum": "#95e6cb",
+    "emerald": "#95e67a",
+    "diamond": "#73d0ff",
+    "master": "#d4bfff",
+    "grandmaster": "#f28779",
+    "challenger": "#7fd8f5"
+  },
+  "shape": {
+    "radius": 8,
+    "control": 6,
+    "icon": 6,
+    "pill": 8,
+    "gap": 1.1
+  },
+  "type": {
+    "headTransform": "none",
+    "headSpacing": 0,
+    "headScale": 1.1,
+    "headColor": "#ffa759"
+  },
+  "app": {
+    "navStyle": "underline",
+    "window": [
+      980,
+      720
+    ]
+  },
+  "home": {
+    "side": "right",
+    "sideWidth": 320,
+    "ranks": "hero",
+    "rows": "tile"
+  },
+  "tiers": {
+    "view": "groups",
+    "grade": "shield",
+    "icon": 36
+  },
+  "match": {
+    "hero": "banner",
+    "tabStyle": "underline",
+    "tips": "card"
+  },
+  "draft": {
+    "steps": "bar"
+  },
+  "assets": {
+    "fundo": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1600\" height=\"1000\" viewBox=\"0 0 1600 1000\"><path d=\"M0 1000V840c260-120 420-60 640 0s460 20 620-80 240-60 340-30V1000z\" fill=\"#272d3a\" opacity=\".8\"/><path d=\"M0 1000V920c300-70 520-20 760 10s540-60 840-50V1000z\" fill=\"#3a4252\" opacity=\".5\"/><circle cx=\"1280\" cy=\"760\" r=\"80\" fill=\"#ffcc66\" opacity=\".08\"/></svg>"
+  },
+  "effects": {
+    "background": "var(--asset-fundo)",
+    "primaryBg": "#ffcc66",
+    "primaryText": "#08090c",
+    "buttonBg": "#2e3543",
+    "buttonBorder": "#656056",
+    "topbarBg": "#1a1f29"
+  },
+  "overlay": {
+    "style": {
+      "skin": "glass",
+      "radius": 8,
+      "bg": "#1a1f29"
+    },
+    "widgets": {
+      "cs": {
+        "variant": "bar",
+        "versus": "bars"
+      },
+      "scout": {
+        "variant": "cards"
+      },
+      "inhib": {
+        "variant": "ring"
+      },
+      "lane": {
+        "variant": "pill"
+      },
+      "offer": {
+        "variant": "banner"
+      }
+    }
+  }
+}
