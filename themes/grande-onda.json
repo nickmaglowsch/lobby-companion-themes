@@ -1,0 +1,122 @@
+{
+  "format": "lobby-companion-theme/1",
+  "id": "grande-onda",
+  "name": "Grande Onda",
+  "author": "Lobby Companion",
+  "description": "Tinta azul, papel e espuma de gravura japonesa. Paleta inspirada no Kanagawa, sem afiliação.",
+  "colors": {
+    "bg": "#1f1f28",
+    "panel": "#272731",
+    "panel2": "#1a1a22",
+    "line": "#3a3a4a",
+    "active": "#363646",
+    "text": "#dcd7ba",
+    "muted": "#aaa58c",
+    "accent": "#7e9cd8",
+    "accentDim": "#4a5777",
+    "onAccent": "#08080a",
+    "good": "#98bb6c",
+    "bad": "#e96469",
+    "warn": "#e6c384",
+    "physical": "#ffa066",
+    "magic": "#7e9cd8",
+    "mixed": "#9b87bc",
+    "trueDamage": "#dcd7ba",
+    "ally": "#7fb4ca",
+    "enemy": "#e96469",
+    "tierS": "#e6c384",
+    "tierA": "#98bb6c",
+    "tierB": "#7e9cd8",
+    "tierC": "#9b87bc",
+    "tierD": "#e96469",
+    "prismatic": "#9b87bc",
+    "goldCard": "#e6c384",
+    "silver": "#c0c8d0",
+    "build": "#ffa066",
+    "iron": "#a39e98",
+    "bronze": "#c48a5c",
+    "silverRank": "#b8c4cc",
+    "goldRank": "#e6c384",
+    "platinum": "#7fb4ca",
+    "emerald": "#98bb6c",
+    "diamond": "#7e9cd8",
+    "master": "#9b87bc",
+    "grandmaster": "#e96469",
+    "challenger": "#7fd8f5"
+  },
+  "shape": {
+    "radius": 0,
+    "control": 0,
+    "icon": 0,
+    "pill": 0,
+    "gap": 1
+  },
+  "type": {
+    "headTransform": "uppercase",
+    "headSpacing": 0.1,
+    "headWeight": 700,
+    "headColor": "#e6c384"
+  },
+  "app": {
+    "nav": "side",
+    "navStyle": "underline",
+    "navIcons": "both",
+    "railWidth": 148,
+    "window": [
+      980,
+      720
+    ]
+  },
+  "home": {
+    "sideWidth": 300,
+    "ranks": "columns",
+    "rows": "row",
+    "chart": "line"
+  },
+  "tiers": {
+    "view": "rows",
+    "grade": "text",
+    "icon": 30
+  },
+  "match": {
+    "hero": "banner",
+    "tabStyle": "underline",
+    "tips": "plain",
+    "chart": "line",
+    "mirror": true
+  },
+  "draft": {
+    "steps": "bar"
+  },
+  "assets": {
+    "fundo": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1600\" height=\"1000\" viewBox=\"0 0 1600 1000\"><g fill=\"none\" stroke=\"#7e9cd8\" stroke-width=\"5\" opacity=\".2\"><path d=\"M0 820c120-160 320-160 420-20 60-120 220-150 330-40 80-110 260-130 360-10 90-110 280-120 490 40\"/><path d=\"M0 890c140-130 310-120 420 0 80-110 230-110 340 0 90-100 260-100 360 0 100-100 290-90 480 20\"/><path d=\"M0 960c150-100 300-90 420 0 90-90 240-90 350 0 100-80 260-80 350 0 110-80 290-70 480 10\"/></g><g fill=\"#dcd7ba\" opacity=\".14\"><circle cx=\"300\" cy=\"680\" r=\"5\"/><circle cx=\"350\" cy=\"650\" r=\"4\"/><circle cx=\"640\" cy=\"690\" r=\"5\"/><circle cx=\"690\" cy=\"660\" r=\"3\"/><circle cx=\"1010\" cy=\"680\" r=\"5\"/><circle cx=\"1060\" cy=\"655\" r=\"4\"/></g></svg>"
+  },
+  "effects": {
+    "background": "var(--asset-fundo)",
+    "primaryBg": "#7e9cd8",
+    "primaryText": "#08080a",
+    "buttonBg": "#2f2f3c",
+    "buttonBorder": "#495069",
+    "topbarBg": "#1a1a22"
+  },
+  "overlay": {
+    "style": {
+      "skin": "edge",
+      "radius": 0,
+      "weight": 700,
+      "bg": "#1a1a22"
+    },
+    "widgets": {
+      "cs": {
+        "variant": "bar",
+        "versus": "table"
+      },
+      "graph": {
+        "thickness": 3
+      },
+      "lane": {
+        "variant": "bar"
+      }
+    }
+  }
+}
