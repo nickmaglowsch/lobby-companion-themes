@@ -1,5 +1,7 @@
 // Rules that replace a human review: nobody reads a theme before it is in the store, so what a robot
-// cannot judge (pictures, fonts, sentences inside the look) stays out. Sharing it by code still works.
+// cannot judge (pictures, sentences inside the look) stays out. Sharing it by code still works.
+// woff2 fonts are accepted (decision of the maintainer, 2026-12-02): the store's themes and the app's
+// own use them for the titles; the app's validator already checks the format.
 const LINK = /https?:|www\.|discord|\b[a-z0-9-]{2,}\.(?:com|net|org|gg|io|br|me|ly|xyz|app|dev|tv|link|ru|co|to|cc|gl|info|shop|site|online|club|top|live)\b/i;
 /** Letters a theme may write by itself in CSS strings (font names, arrows, small marks). */
 const MAX_CSS_LETTERS = 60;
@@ -41,7 +43,8 @@ export function autoErrors(t) {
   const errors = [];
   for (const k of ["name", "author", "description"]) if (LINK.test(t[k]) || t[k].includes("@")) errors.push(`"${k}" may not have links, sites or contacts`);
   for (const [k, a] of Object.entries(t.assets)) {
-    if (!a.startsWith("<svg")) errors.push(`asset "${k}": only SVG is accepted in the store (no pictures or fonts)`);
+    if (a.startsWith("data:font/woff2;base64,")) continue;
+    if (!a.startsWith("<svg")) errors.push(`asset "${k}": only SVG drawings and woff2 fonts are accepted in the store (no pictures)`);
     else {
       if (/<\s*(?:[\w-]+:)?(?:text|tspan|textpath|title|desc|animate\w*|set)\b/i.test(a)) errors.push(`asset "${k}": the SVG may not have text or animation`);
       // Entities can spell a tag or a text; a drawing does not need them. `data:` would embed a picture.
