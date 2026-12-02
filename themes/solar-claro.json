@@ -76,6 +76,8 @@
     "icon": 36
   },
   "match": {
+    "splash": false,
+    "cards": "bar",
     "hero": "card",
     "tabStyle": "pill",
     "tips": "edge"
