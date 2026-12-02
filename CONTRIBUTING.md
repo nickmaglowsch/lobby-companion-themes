@@ -53,3 +53,4 @@ Para **atualizar**, mude o mesmo arquivo num PR novo. Para **tirar**, apague o a
 - Block an account: add its numeric id (`gh api users/<login> --jq .id`) to `blocked.json`.
 - Stop merging by itself: disable the `theme` workflow in the Actions tab.
 - Pull requests that change anything outside `themes/` are never merged by the robot.
+- `themes/hextec.json` (the standard look) and `themes/voltagem.json` are the app's own themes: every copy of the app follows them. The robot only merges changes to them from a code owner (`.github/CODEOWNERS`); from anyone else the pull request fails.

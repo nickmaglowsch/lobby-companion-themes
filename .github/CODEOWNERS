@@ -1,0 +1,6 @@
+# The themes the app uses by itself (the standard one and Voltagem): only these people may change them.
+# The theme workflow refuses a pull request to these files from anyone else (scripts/gate.mjs), even
+# with every other check passing.
+/themes/hextec.json @nickmaglowsch
+/themes/voltagem.json @nickmaglowsch
+/.github/CODEOWNERS @nickmaglowsch

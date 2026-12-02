@@ -1,0 +1,163 @@
+{
+  "format": "lobby-companion-theme/1",
+  "id": "hextec",
+  "name": "Hextec",
+  "author": "Lobby Companion",
+  "description": "The standard look of Lobby Companion: deep blue panels with gold accents.",
+  "colors": {
+    "bg": "#010a13",
+    "panel": "#0a1428",
+    "panel2": "#091428",
+    "line": "#1e2328",
+    "active": "#1e282d",
+    "text": "#f0e6d2",
+    "muted": "#a09b8c",
+    "accent": "#c8aa6e",
+    "accentDim": "#785a28",
+    "onAccent": "#010a13",
+    "good": "#2fbf71",
+    "bad": "#e84057",
+    "warn": "#e5a93b",
+    "physical": "#e07a3f",
+    "magic": "#4a9fe8",
+    "mixed": "#b07ae0",
+    "trueDamage": "#e8e8e8",
+    "ally": "#5cb8ff",
+    "enemy": "#ff6b7d",
+    "tierS": "#e5c76b",
+    "tierA": "#2fbf71",
+    "tierB": "#5cb8ff",
+    "tierC": "#a09b8c",
+    "tierD": "#ff6b7d",
+    "prismatic": "#b98cff",
+    "goldCard": "#e5c76b",
+    "silver": "#b8c4cc",
+    "build": "#ff9d5c",
+    "iron": "#a09b8c",
+    "bronze": "#c08457",
+    "silverRank": "#b8c4cc",
+    "goldRank": "#e5c76b",
+    "platinum": "#4fc3b0",
+    "emerald": "#2fbf71",
+    "diamond": "#7fa8ff",
+    "master": "#c77dff",
+    "grandmaster": "#ff6b6b",
+    "challenger": "#7fe0ff"
+  },
+  "shape": {
+    "radius": 6,
+    "control": 4,
+    "icon": 4,
+    "pill": 14,
+    "border": 1,
+    "iconBorder": 1,
+    "gap": 1
+  },
+  "type": {
+    "family": "\"Segoe UI Variable Text\", \"Segoe UI\", system-ui, sans-serif",
+    "headFamily": "inherit",
+    "scale": 1,
+    "headScale": 1,
+    "headTransform": "uppercase",
+    "headSpacing": 0.04,
+    "headWeight": 700,
+    "headColor": ""
+  },
+  "effects": {
+    "background": "none",
+    "panel": "none",
+    "topbar": "none",
+    "shadow": "none",
+    "dialogShadow": "0 6px 24px rgb(0 0 0 / 0.6)",
+    "primary": "none",
+    "primaryBg": "",
+    "primaryText": "",
+    "buttonBg": "",
+    "buttonBorder": "",
+    "cardBorder": "",
+    "topbarBg": "",
+    "blur": 0,
+    "speed": 0.15
+  },
+  "app": {
+    "scheme": "dark",
+    "nav": "top",
+    "navStyle": "pill",
+    "navIcons": "none",
+    "railWidth": 148,
+    "window": null
+  },
+  "home": {
+    "side": "left",
+    "sideWidth": 276,
+    "sections": [
+      "profile",
+      "ranks",
+      "evolution",
+      "versus"
+    ],
+    "ranks": "columns",
+    "chart": "area",
+    "rows": "row",
+    "summary": true
+  },
+  "tiers": {
+    "view": "table",
+    "columns": [
+      "rank",
+      "name",
+      "wr",
+      "delta",
+      "pr",
+      "br",
+      "pctLane",
+      "games"
+    ],
+    "grade": "text",
+    "icon": 24
+  },
+  "match": {
+    "hero": "bar",
+    "splash": true,
+    "cards": "ring",
+    "tabs": [
+      "performance",
+      "summary",
+      "scoreboard",
+      "stats",
+      "graphs",
+      "timeline"
+    ],
+    "tabStyle": "underline",
+    "tips": "edge",
+    "mirror": false,
+    "chart": "area"
+  },
+  "draft": {
+    "layout": "",
+    "mirror": false,
+    "steps": "pill"
+  },
+  "overlay": {
+    "style": {
+      "skin": "panel",
+      "bg": "",
+      "border": "",
+      "text": "",
+      "muted": "",
+      "accent": "",
+      "good": "",
+      "bad": "",
+      "ally": "",
+      "enemy": "",
+      "gold": "",
+      "radius": 4,
+      "borderWidth": 1,
+      "opacity": 1,
+      "shadow": "none",
+      "family": "\"Segoe UI\", system-ui, sans-serif",
+      "weight": 600,
+      "scale": 1
+    }
+  }
+}
