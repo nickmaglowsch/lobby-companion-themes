@@ -77,6 +77,8 @@
     "icon": 24
   },
   "match": {
+    "splash": false,
+    "cards": "bar",
     "hero": "bar",
     "tabStyle": "block",
     "tips": "edge",
