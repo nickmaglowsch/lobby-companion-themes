@@ -23,7 +23,7 @@
     "mixed": "#7a4fa3",
     "trueDamage": "#55524a",
     "ally": "#2f68a8",
-    "enemy": "#b3261e",
+    "enemy": "#9c1f6b",
     "tierS": "#8f5f00",
     "tierA": "#2c7a4b",
     "tierB": "#2f68a8",
@@ -99,6 +99,8 @@
     ]
   },
   "match": {
+    "splash": false,
+    "cards": "number",
     "hero": "card",
     "tabStyle": "pill",
     "tips": "card",
