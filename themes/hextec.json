@@ -77,7 +77,15 @@
     "cardBorder": "#3c3020",
     "topbarBg": "#010a13",
     "blur": 0,
-    "speed": 0.15
+    "speed": 0.15,
+    "scrollbar": "#5b4521",
+    "scrollbarHover": "#c8aa6e",
+    "scrollbarTrack": "#010a13",
+    "scrollbarSize": 6,
+    "scrollbarRadius": 0,
+    "focus": "#0ac8b9",
+    "selection": "rgb(10 200 185 / 0.3)",
+    "inputBg": "#010a13"
   },
   "app": {
     "scheme": "dark",
