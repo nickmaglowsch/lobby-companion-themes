@@ -1,0 +1,147 @@
+{
+  "format": "lobby-companion-theme/1",
+  "id": "xbox",
+  "name": "Xbox",
+  "author": "Lobby Companion",
+  "description": "Preto com verde radioativo brilhando, cromado nas bordas, um núcleo aceso e feixes de luz no fundo.",
+  "colors": {
+    "bg": "#050805",
+    "panel": "#121612",
+    "panel2": "#0b0e0b",
+    "line": "#2a3327",
+    "active": "#1f2a17",
+    "text": "#eef5e4",
+    "muted": "#a2b199",
+    "accent": "#9be21a",
+    "accentDim": "#4a5a3c",
+    "onAccent": "#0a1400",
+    "good": "#3fe0c5",
+    "bad": "#ff5468",
+    "warn": "#ffc53d",
+    "physical": "#ff8c42",
+    "magic": "#4fb0ff",
+    "mixed": "#c27bff",
+    "trueDamage": "#f0f0f0",
+    "ally": "#59c6ff",
+    "enemy": "#ff6b7d",
+    "tierS": "#ffd84a",
+    "tierA": "#9be21a",
+    "tierB": "#3fe0c5",
+    "tierC": "#a8b4a4",
+    "tierD": "#ff6b7d",
+    "prismatic": "#d08cff",
+    "goldCard": "#ffd84a",
+    "silver": "#c8d0cb",
+    "build": "#ff9d4a",
+    "iron": "#a39e95",
+    "bronze": "#cc8a58",
+    "silverRank": "#c8d0cb",
+    "goldRank": "#f2c94c",
+    "platinum": "#3fd6c0",
+    "emerald": "#4fe07a",
+    "diamond": "#7fa8ff",
+    "master": "#c77dff",
+    "grandmaster": "#ff6b6b",
+    "challenger": "#8fe6ff"
+  },
+  "shape": {
+    "radius": 10,
+    "control": 6,
+    "icon": 6,
+    "pill": 16,
+    "border": 1,
+    "iconBorder": 1,
+    "gap": 1.05
+  },
+  "type": {
+    "family": "\"Segoe UI Variable Text\", \"Segoe UI\", system-ui, sans-serif",
+    "headFamily": "Bahnschrift, \"Segoe UI Variable Display\", \"Segoe UI\", sans-serif",
+    "headTransform": "uppercase",
+    "headSpacing": 0.12,
+    "headWeight": 600,
+    "headScale": 1.05,
+    "headColor": "#9be21a"
+  },
+  "effects": {
+    "background": "var(--asset-glow)",
+    "panel": "linear-gradient(180deg, rgb(255 255 255 / 0.06), rgb(255 255 255 / 0) 38%)",
+    "topbar": "linear-gradient(180deg, #5d655d 0%, #2c312c 46%, #121512 54%, #1b201b 100%)",
+    "topbarBg": "#141814",
+    "shadow": "inset 0 1px 0 rgb(255 255 255 / 0.07), 0 2px 10px rgb(0 0 0 / 0.55)",
+    "dialogShadow": "0 0 0 1px rgb(155 226 26 / 0.5), 0 18px 60px rgb(0 0 0 / 0.75), 0 0 40px rgb(155 226 26 / 0.15)",
+    "primary": "radial-gradient(130% 160% at 50% 0%, #e4ff8c, #9be21a 42%, #3f7a00)",
+    "primaryBg": "#8fd414",
+    "primaryText": "#0a1400",
+    "buttonBg": "#1a1f1a",
+    "buttonBorder": "#56614f",
+    "cardBorder": "#3a4d2a"
+  },
+  "app": {
+    "nav": "top",
+    "navStyle": "pill",
+    "navIcons": "none",
+    "window": [
+      960,
+      720
+    ]
+  },
+  "home": {
+    "sideWidth": 300,
+    "ranks": "hero",
+    "rows": "row",
+    "chart": "area"
+  },
+  "tiers": {
+    "view": "rows",
+    "grade": "badge",
+    "icon": 30
+  },
+  "match": {
+    "hero": "banner",
+    "cards": "ring",
+    "tabStyle": "pill",
+    "tips": "card"
+  },
+  "draft": {
+    "steps": "dots"
+  },
+  "overlay": {
+    "style": {
+      "skin": "panel",
+      "bg": "#0a0e0a",
+      "border": "#6fa81a",
+      "text": "#eef5e4",
+      "accent": "#9be21a",
+      "radius": 10,
+      "borderWidth": 1,
+      "opacity": 0.94,
+      "shadow": "0 0 14px rgb(155 226 26 / 0.25), 0 2px 10px rgb(0 0 0 / 0.6)",
+      "family": "Bahnschrift, \"Segoe UI\", system-ui, sans-serif",
+      "weight": 600
+    },
+    "widgets": {
+      "cs": {
+        "variant": "ring"
+      },
+      "item": {
+        "skin": "edge"
+      },
+      "scout": {
+        "variant": "cards"
+      },
+      "inhib": {
+        "variant": "ring"
+      },
+      "lane": {
+        "variant": "pill"
+      },
+      "offer": {
+        "variant": "badge"
+      }
+    }
+  },
+  "css": ":scope { font-synthesis: none; }\n[data-ui=\"topbar\"] { border-bottom: 1px solid #9be21a; box-shadow: 0 1px 0 rgb(0 0 0 / 0.9), 0 6px 22px rgb(155 226 26 / 0.22); }\n[data-ui=\"nav\"] button { font-family: var(--font-head); font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; }\n[data-ui=\"nav\"] button[aria-current=\"page\"] { color: #0a1400; background-image: radial-gradient(120% 140% at 50% 0%, #e4ff8c, #9be21a 45%, #4d8f00); box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.6), 0 0 14px rgb(155 226 26 / 0.45); }\nh2 { text-shadow: 0 0 12px rgb(155 226 26 / 0.45); }\n[data-ui=\"match-row\"]:hover { border-color: #9be21a; box-shadow: 0 0 12px rgb(155 226 26 / 0.25); }\n[data-ui=\"home-ranks\"] button[aria-pressed=\"true\"], [data-ui=\"tiers-filters\"] button[aria-pressed=\"true\"], [data-ui=\"match-tabs\"] button[aria-pressed=\"true\"] { border-color: #9be21a; box-shadow: inset 0 0 14px rgb(155 226 26 / 0.22); }\n[data-ui=\"home-summary\"] b, [data-ui=\"match-card\"] b, [data-ui=\"match-hero\"] b { font-family: Bahnschrift, var(--font); }",
+  "assets": {
+    "glow": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1600\" height=\"1000\" viewBox=\"0 0 1600 1000\"><defs><radialGradient id=\"h\" cx=\"0.8\" cy=\"0.2\" r=\"0.75\"><stop stop-color=\"#7ed300\" stop-opacity=\"0.34\"/><stop offset=\"0.45\" stop-color=\"#3f7a00\" stop-opacity=\"0.12\"/><stop offset=\"1\" stop-color=\"#000\" stop-opacity=\"0\"/></radialGradient><radialGradient id=\"o\" cx=\"0.42\" cy=\"0.38\" r=\"0.6\"><stop stop-color=\"#e9ff9a\" stop-opacity=\"0.55\"/><stop offset=\"0.35\" stop-color=\"#8fe000\" stop-opacity=\"0.32\"/><stop offset=\"0.8\" stop-color=\"#2f6000\" stop-opacity=\"0.12\"/><stop offset=\"1\" stop-color=\"#000\" stop-opacity=\"0\"/></radialGradient><linearGradient id=\"s\" x1=\"0\" y1=\"1\" x2=\"1\" y2=\"0\"><stop stop-color=\"#9be21a\" stop-opacity=\"0\"/><stop offset=\"0.45\" stop-color=\"#9be21a\" stop-opacity=\"0.55\"/><stop offset=\"0.8\" stop-color=\"#e6ff9c\" stop-opacity=\"0.85\"/><stop offset=\"1\" stop-color=\"#e6ff9c\" stop-opacity=\"0\"/></linearGradient><linearGradient id=\"v\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop stop-color=\"#000\" stop-opacity=\"0.55\"/><stop offset=\"0.55\" stop-color=\"#000\" stop-opacity=\"0\"/></linearGradient><filter id=\"b1\" x=\"-20%\" y=\"-20%\" width=\"140%\" height=\"140%\"><feGaussianBlur stdDeviation=\"28\"/></filter><filter id=\"b2\" x=\"-20%\" y=\"-20%\" width=\"140%\" height=\"140%\"><feGaussianBlur stdDeviation=\"6\"/></filter><filter id=\"b3\" x=\"-20%\" y=\"-20%\" width=\"140%\" height=\"140%\"><feGaussianBlur stdDeviation=\"1.2\"/></filter></defs><rect width=\"1600\" height=\"1000\" fill=\"#030603\"/><rect width=\"1600\" height=\"1000\" fill=\"url(#h)\"/><g fill=\"none\" stroke=\"url(#s)\" stroke-linecap=\"round\"><path d=\"M-200 1080C300 860 820 560 1720 40\" stroke-width=\"150\" opacity=\"0.22\" filter=\"url(#b1)\"/><path d=\"M-120 1040C420 820 900 600 1700 180\" stroke-width=\"44\" opacity=\"0.35\" filter=\"url(#b2)\"/><path d=\"M-60 960C380 800 980 540 1680 120\" stroke-width=\"5\" opacity=\"0.8\" filter=\"url(#b3)\"/><path d=\"M80 1060C560 840 1040 680 1700 300\" stroke-width=\"3\" opacity=\"0.6\" filter=\"url(#b3)\"/><path d=\"M-140 900C300 700 760 420 1500 -40\" stroke-width=\"2\" opacity=\"0.5\"/><path d=\"M300 1100C760 880 1200 760 1720 520\" stroke-width=\"18\" opacity=\"0.18\" filter=\"url(#b2)\"/></g><circle cx=\"1330\" cy=\"250\" r=\"230\" fill=\"url(#o)\"/><circle cx=\"1330\" cy=\"250\" r=\"150\" fill=\"none\" stroke=\"#c8f560\" stroke-opacity=\"0.18\" stroke-width=\"2\"/><circle cx=\"1330\" cy=\"250\" r=\"196\" fill=\"none\" stroke=\"#bfc7c0\" stroke-opacity=\"0.08\" stroke-width=\"10\"/><rect width=\"1600\" height=\"1000\" fill=\"url(#v)\"/></svg>"
+  }
+}
