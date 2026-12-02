@@ -19,7 +19,7 @@ To **update** your theme, change the same file in a new pull request. To **remov
 ## Rules
 
 - It is yours, or you may share it.
-- No logos, brand names as the theme's name, game art, offensive content, ads or personal data.
+- No logos, game art, offensive content, ads or personal data.
 - Nothing that disguises, hides or moves what the player needs to read before clicking.
 - By opening the pull request you publish the theme under the [MIT license](LICENSE).
 
@@ -45,7 +45,7 @@ Para **atualizar**, mude o mesmo arquivo num PR novo. Para **tirar**, apague o a
 
 **O robô confere:** um arquivo só, `themes/<id>.json`, de até 300 KB; o validador do app, com contraste legível, autor e descrição; id, nome e autor que não sejam de outra pessoa; até 5 temas novos por dia e 40 no total por conta; só desenhos SVG em `assets` (sem texto, animação ou arquivo embutido; nada de fotos e fontes, porque ninguém olha antes: esses temas continuam podendo ser compartilhados por código ou arquivo); nada de links, sites ou contatos, e só textos curtos no CSS e nas janelinhas.
 
-**Regras:** é seu ou você pode compartilhar; sem logos, marcas no nome, arte do jogo, conteúdo ofensivo, anúncios ou dados pessoais; nada que disfarce, esconda ou mova o que o jogador precisa ler antes de clicar. Ao abrir o PR você publica o tema sob a [licença MIT](LICENSE). Quem quebrar uma regra que o robô não vê tem o tema retirado e pode ser bloqueado. Viu um? [Denuncie](https://github.com/nickmaglowsch/lobby-companion-themes/issues/new).
+**Regras:** é seu ou você pode compartilhar; sem logos, arte do jogo, conteúdo ofensivo, anúncios ou dados pessoais; nada que disfarce, esconda ou mova o que o jogador precisa ler antes de clicar. Ao abrir o PR você publica o tema sob a [licença MIT](LICENSE). Quem quebrar uma regra que o robô não vê tem o tema retirado e pode ser bloqueado. Viu um? [Denuncie](https://github.com/nickmaglowsch/lobby-companion-themes/issues/new).
 
 ## For the maintainer
 
