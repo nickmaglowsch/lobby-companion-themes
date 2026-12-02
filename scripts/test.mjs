@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
-import { MAX_DAY, MAX_TOTAL, ownerErrors, pickFile } from "./gate.mjs";
+import { codeOwners, guardErrors, MAX_DAY, MAX_TOTAL, ownerErrors, pickFile } from "./gate.mjs";
 import { autoErrors } from "./rules.mjs";
 import { readAll } from "./store.mjs";
 
@@ -56,6 +56,19 @@ for (const bad of [
   { owners: Object.fromEntries(Array.from({ length: MAX_TOTAL }, (_, i) => [`t${i}`, own(1)])) },
 ]) assert.ok(ownerErrors({ ...base, ...bad }).length, JSON.stringify(bad).slice(0, 120));
 assert.deepEqual(ownerErrors({ ...base, limits: false, owners: Object.fromEntries(Array.from({ length: 60 }, (_, i) => [`t${i}`, own(1, { at: "2026-12-09T12:00:00Z" })])) }), []);
+
+// The app's own themes: only their code owners.
+const codeowners = readFileSync(join(ROOT, ".github", "CODEOWNERS"), "utf8");
+for (const id of ["hextec", "voltagem"]) {
+  assert.ok(codeOwners(codeowners, `themes/${id}.json`)?.length, id);
+  assert.ok(guardErrors({ id, login: "someone-else", codeowners }).length, id);
+  assert.deepEqual(guardErrors({ id, login: "NickMaglowsch", codeowners }), [], id);
+}
+assert.deepEqual(guardErrors({ id: "aurora", login: "someone-else", codeowners }), []);
+assert.deepEqual(codeOwners(["*.json @a", "themes/ @b", "/themes/x.json @c # comment"].join("\n"), "themes/x.json"), ["@c"]);
+assert.deepEqual(codeOwners(["/themes/x.json @c", "themes/ @b"].join("\r\n"), "themes/x.json"), ["@b"]);
+assert.deepEqual(codeOwners("/themes/x.json @c", "themes/x.jsonx"), null);
+assert.deepEqual(codeOwners("x.y @a", "themes/xxy"), null);
 
 // Every theme has an owner.
 const owners = JSON.parse(readFileSync(join(ROOT, "owners.json"), "utf8"));

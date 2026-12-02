@@ -13,8 +13,6 @@ const APP = resolve(process.env.APP || join(ROOT, "app"));
 const S = await import(pathToFileURL(join(APP, "src/lib/theme/schema.ts")).href);
 
 const MAX_FILE = 300_000;
-/** Themes that come with the app: the app refuses a file with these names. */
-const RESERVED = ["hextec", "voltagem"];
 /** Control, invisible and text-direction characters: they disguise a name. */
 const HIDDEN = [[0, 0x1f], [0x7f, 0x9f], [0xad, 0xad], [0x200b, 0x200f], [0x2028, 0x202e], [0x2060, 0x206f], [0xfeff, 0xfeff]];
 const hidden = (text) => [...text].some((c) => HIDDEN.some(([a, b]) => c.codePointAt(0) >= a && c.codePointAt(0) <= b));
@@ -30,7 +28,6 @@ export function readTheme(dir, file) {
   const id = file.replace(/\.json$/, "");
   if (!file.endsWith(".json") || !S.ID.test(id)) return { id, errors: ["the file name must be <id>.json, with a-z, 0-9 and -"], notes };
   if (/^(con|prn|aux|nul|com\d|lpt\d)$/.test(id)) errors.push("Windows does not allow this file name");
-  if (RESERVED.includes(id)) errors.push("this id belongs to a theme that comes with the app");
   if (!lstatSync(path).isFile()) return { id, errors: ["not a regular file"], notes };
   if (lstatSync(path).size > MAX_FILE) return { id, errors: [`larger than ${MAX_FILE / 1000} KB`], notes };
   let raw;
@@ -60,7 +57,7 @@ export const listFiles = (dir) => readdirSync(dir).sort();
 /** Reads everything; names repeated between themes are errors. */
 export function readAll(dir) {
   const all = listFiles(dir).map((f) => readTheme(dir, f));
-  const names = new Map(["hextec", "voltagem"].map((n) => [n, n]));
+  const names = new Map();
   for (const x of all) {
     const name = x.theme?.name.trim().toLowerCase();
     if (!name) continue;

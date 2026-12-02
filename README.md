@@ -10,8 +10,9 @@ Themes made by players for [Lobby Companion](https://github.com/nickmaglowsch/lo
 
 - `themes/<id>.json`: one file per theme. The format and every field are in the [theme skill](https://github.com/nickmaglowsch/lobby-companion/tree/main/skills/lobby-companion-theme).
 - Every pull request is checked by the app's own validator (no network, no dangerous CSS, readable contrast) and pictured on every screen. **If everything passes, it is merged by itself:** no person looks at it first. [What is checked](CONTRIBUTING.md#what-the-robot-checks).
-- Every merge publishes the catalog (`index.json`, the themes and the pictures) to GitHub Pages. The app only downloads it when someone opens the store, and checks each theme again before using it.
+- Every merge publishes the catalog (`index.json`, the themes and the pictures) to GitHub Pages. The app downloads its own two themes when it opens (and every 6 hours), the rest only when someone opens the store, and checks each theme again before using it.
 - A theme only changes the look: it cannot turn features on, show new data or use the network.
+- `hextec` (the standard look) and `voltagem` are the app's own themes: the app keeps them up to date from here, so changing them here changes the app with no new version. Only the code owners (`.github/CODEOWNERS`) can change them.
 
 ## License
 

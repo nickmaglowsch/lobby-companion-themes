@@ -46,6 +46,29 @@ export function ownerErrors({ id, status, user, author, owners, blocked, now, li
   return errors;
 }
 
+/** Who may change `path` by `.github/CODEOWNERS` (`@login`s; the last matching line wins, as on GitHub),
+ *  or null when the file has no code owners. Patterns: `/path/from/root`, `dir/`, `name`, with `*`. */
+export function codeOwners(text, path) {
+  const rx = (pat) => {
+    const anchored = pat.startsWith("/") || pat.slice(0, -1).includes("/");
+    const body = pat.replace(/^\//, "").split("*").map((p) => p.replace(/[.+?^${}()|[\]\\]/g, "\\$&")).join("[^/]*");
+    return new RegExp(`${anchored ? "^" : "(^|/)"}${body}${pat.endsWith("/") ? "" : "(/|$)"}`);
+  };
+  let owners = null;
+  for (const line of text.split(/\r?\n/)) {
+    const [pat, ...who] = line.replace(/#.*/, "").trim().split(/\s+/);
+    if (pat && rx(pat).test(path)) owners = who;
+  }
+  return owners;
+}
+
+/** The themes of the app itself (in CODEOWNERS) only change by its code owners. */
+export function guardErrors({ id, login, codeowners }) {
+  const who = codeOwners(codeowners, `themes/${id}.json`);
+  if (!who) return [];
+  return who.some((o) => o.toLowerCase() === `@${login}`.toLowerCase()) ? [] : [`"${id}" is a theme of the app: only its code owners can change or remove it`];
+}
+
 /** The one file a theme pull request changes, or why it is not one. */
 export function pickFile(files) {
   const other = files.filter((f) => !FILE.test(f.filename));
@@ -90,6 +113,8 @@ async function inspect() {
     if (theme && !errors.length && Buffer.byteLength(canonical(theme)) > MAX_BLOB) errors.push(`larger than ${MAX_BLOB / 1000} KB`);
   }
   errors.push(...ownerErrors({ id, status, user, author: theme?.author, owners, blocked, limits, now: Date.now() }));
+  const guard = join(ROOT, ".github", "CODEOWNERS");
+  errors.push(...guardErrors({ id, login: pr.user.login, codeowners: existsSync(guard) ? readFileSync(guard, "utf8") : "" }));
   return { limits, verdict: errors.length ? "fail" : "ok", lines: errors, id, status, raw, user, login: pr.user.login, author: theme?.author ?? "" };
 }
 
