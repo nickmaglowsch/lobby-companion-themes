@@ -85,6 +85,7 @@
     "icon": 34
   },
   "match": {
+    "cards": "bar",
     "hero": "card",
     "tabStyle": "block"
   },
