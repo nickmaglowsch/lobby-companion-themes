@@ -67,7 +67,15 @@
     "buttonBorder": "rgb(255 255 255 / 0.07)",
     "cardBorder": "rgb(255 255 255 / 0.05)",
     "topbarBg": "#15181e",
-    "dialogShadow": "0 18px 60px rgb(0 0 0 / 0.7)"
+    "dialogShadow": "0 18px 60px rgb(0 0 0 / 0.7)",
+    "scrollbar": "#353940",
+    "scrollbarHover": "#4f545e",
+    "scrollbarSize": 6,
+    "scrollbarRadius": 6,
+    "focus": "#30d9d3",
+    "selection": "rgb(245 0 61 / 0.35)",
+    "inputBg": "#14161c",
+    "control": "#f5003d"
   },
   "app": {
     "nav": "top",
