@@ -79,6 +79,8 @@
     "icon": 30
   },
   "match": {
+    "splash": false,
+    "cards": "number",
     "hero": "banner",
     "tabStyle": "underline",
     "tips": "plain",
