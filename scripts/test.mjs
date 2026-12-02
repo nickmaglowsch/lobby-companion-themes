@@ -13,15 +13,23 @@ const theme = (o) => normalize({ format: FORMAT, id: "x", name: "X", author: "A"
 const svg = (body) => ({ assets: { a: `<svg xmlns="http://www.w3.org/2000/svg">${body}</svg>` } });
 const widget = (text) => ({ overlay: { custom: [{ id: "w", node: { type: "col", children: [{ type: "text", text }] } }] } });
 
-// What is in the store passes.
-for (const x of readAll(join(ROOT, "themes"))) assert.deepEqual([x.id, [...x.errors, ...autoErrors(x.theme)]], [x.id, []]);
+// What is in the store passes. Exception: the club crests of these two (images, merged by the
+// maintainer in PR 64, 2026-12-02); the robot keeps refusing images in any pull request.
+const IMAGES = new Set(["santos", "corinthians"]);
+const picture = (e) => / accepted in the store \(no pictures\)$/.test(e);
+for (const x of readAll(join(ROOT, "themes"))) {
+  const errors = [...x.errors, ...autoErrors(x.theme)].filter((e) => !(IMAGES.has(x.id) && picture(e)));
+  assert.deepEqual([x.id, errors], [x.id, []]);
+}
 
-for (const good of [{}, svg('<path d="M0 0"/><circle r="2" fill="url(#g)"/>'), widget("{cs.perMin} CS/min · {time}"), { css: '[data-ui="match-row"] { font-family: "Segoe UI"; } h2::before { content: "★ "; }' }]) {
+const font = { assets: { f: "data:font/woff2;base64,d09GMgABAAAAAA==" }, type: { headFamily: "f, serif" } };
+assert.ok(Object.keys(theme(font).assets).length, "the app keeps a woff2 font");
+for (const good of [{}, font, svg('<path d="M0 0"/><circle r="2" fill="url(#g)"/>'), widget("{cs.perMin} CS/min · {time}"), { css: '[data-ui="match-row"] { font-family: "Segoe UI"; } h2::before { content: "★ "; }' }]) {
   assert.deepEqual(autoErrors(theme(good)), [], JSON.stringify(good));
 }
 for (const bad of [
   { name: "site.com" }, { author: "me@x" }, { description: "entre em www.exemplo agora" }, { description: "discord do servidor novo" },
-  { assets: { a: "data:image/png;base64,AAAA" } }, { assets: { a: "data:font/woff2;base64,AAAA" } },
+  { assets: { a: "data:image/png;base64,AAAA" } },
   svg("<text>oi</text>"), svg("<TSPAN>oi</TSPAN>"), svg('<svg:text xmlns:svg="http://www.w3.org/2000/svg">oi</svg:text>'), svg("<title>oi</title>"), svg("<style>a::before{content:'oi'}</style>"), svg("&#60;text&#62;"), svg('<path fill="data:image/png;base64,AA"/>'), svg("<!-- oi -->"),
   { css: `h2::before { content: "${"palavra ".repeat(12)}"; }` }, { css: `:scope { --x: "${"palavra ".repeat(12)}"; }` },
   { css: `h2::before { content: "[${"palavra ".repeat(12)}]"; }` }, { css: `h2::before { content: "/*${"palavra ".repeat(12)}*/"; }` }, { css: `[a="["] h2::before { content: "${"palavra ".repeat(12)}"; }` },
