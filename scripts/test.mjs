@@ -4,7 +4,7 @@ import { readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { codeOwners, guardErrors, MAX_DAY, MAX_TOTAL, ownerErrors, pickFile } from "./gate.mjs";
-import { autoErrors } from "./rules.mjs";
+import { alphaOf, autoErrors, fontStackOk, varValueProblem } from "./rules.mjs";
 import { readAll } from "./store.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -39,6 +39,31 @@ for (const bad of [
 ]) {
   const t = theme(bad);
   if (t && !(bad.assets && !Object.keys(t.assets).length)) assert.ok(autoErrors(t).length, JSON.stringify(bad));
+}
+
+// Font stacks, values that become CSS variables and the parts of the app themes cannot change.
+for (const ok of ['"Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif', "inherit", "exo-2, 'Segoe UI', sans-serif", "Bahnschrift"]) assert.ok(fontStackOk(ok), ok);
+for (const bad of ['Segoe UI"', '"Segoe UI', "'Segoe UI\"", '"Segoe "UI"', "Segoe UI, ", ",serif", '""', "a,,b"]) assert.ok(!fontStackOk(bad), bad);
+assert.equal(varValueProblem('linear-gradient(red, blue) "a;b{c}"'), null);
+for (const bad of ['"a', "a'", "a;b", "a{", "}"]) assert.ok(varValueProblem(bad), bad);
+assert.deepEqual([alphaOf("#fff"), alphaOf("#ffffff"), alphaOf("rgb(1 2 3)"), alphaOf("transparent")], [1, 1, 1, 0]);
+assert.deepEqual([alphaOf("#ffff"), alphaOf("#ffffff80").toFixed(2), alphaOf("oklch(0.7 0.1 80 / 40%)"), alphaOf("rgba(1, 2, 3, 0.5)")], [1, "0.50", 0.4, 0.5]);
+assert.ok(Number.isNaN(alphaOf("oklch(0.7 0.1 80 / none)")));
+for (const good of [
+  { type: { family: "'Cascadia Mono', monospace", headFamily: "inherit" } }, { overlay: { style: { family: "Bahnschrift, sans-serif", muted: "" } } },
+  { colors: { muted: "oklch(0.7 0.02 80 / 0.9)" } }, { effects: { background: 'linear-gradient(red, blue)' } },
+  { css: '.card { --gap: 4px; letter-spacing: 0.02em; color: var(--text); } /* visibility: hidden */ h2::before { content: "visibility:"; }' },
+  { overlayCss: ".cards { --good: #0f0; --o-gold: #fc0; }" },
+]) assert.deepEqual(autoErrors(theme(good)), [], JSON.stringify(good));
+for (const bad of [
+  { type: { family: 'Segoe UI"' } }, { type: { headFamily: "'Cinzel" } }, { overlay: { style: { family: '"Segoe UI", "' } } },
+  { colors: { muted: "transparent" } }, { colors: { text: "#f0e6d210" } }, { overlay: { style: { muted: "rgb(1 2 3 / 0.2)" } } }, { colors: { muted: "oklch(0.7 0.1 80 / none)" } },
+  { css: "h2 { visibility: collapse; }" }, { css: "p{VISIBILITY:visible}" }, { css: "a { content-visibility: auto; }" }, { css: "a { -webkit-text-fill-color: red; }" },
+  { css: "a { pointer-events: auto; }" }, { css: "a { text-indent: 2em; }" }, { css: ".x { --caption-h: 50px; }" }, { css: ".x{--muted:red}" },
+  { overlayCss: ".cards { --k: 2; }" }, { overlayCss: ".cards { --o-muted: red; }" }, { overlayCss: "b { visibility: visible; }" },
+]) {
+  const t = theme(bad);
+  assert.ok(t && autoErrors(t).length, JSON.stringify(bad));
 }
 
 // Files.
